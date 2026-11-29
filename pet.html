@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Pet | Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#450920;--berry:#963e56;--rose:#DA627D;--blush:#FFA5AB;--cream:#F9DBBD;--paper:#FFF8E8;--gold:#b28a4b;--olive:#526343}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--wine);font-family:'DM Sans',sans-serif;background:#f8e8b9}
+nav {background-color:#450920;padding:28px 15px;text-align:center;border-bottom:4px solid #DA627D;}
+nav a {display:inline-block;font-family:'Cinzel',serif;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;color:#F9DBBD;text-decoration:none;margin:8px 12px;transition:all 0.3s ease;}
+nav a:hover {color:#FFA5AB;text-shadow:0 0 12px rgba(255,165,171,0.6);transform:translateY(-3px);}
+@media(max-width:700px){nav{padding:15px 8px;}nav a{font-size:11px;margin:7px;}}
+.page{background:url('background/background17.jpg') center top/cover fixed;padding:65px 20px 85px;min-height:100vh}.intro{max-width:880px;margin:auto;text-align:center}.eyebrow{display:inline-block;font-family:Cinzel,serif;font-size:12px;letter-spacing:2.5px;font-weight:800;color:#fff4db;background:var(--wine);border:1px solid var(--gold);padding:10px 18px}.intro h1{font-family:'Playfair Display',serif;font-size:clamp(48px,8vw,100px);font-weight:700;line-height:1.04;margin:20px 0 12px;color:var(--wine);text-shadow:2px 3px #fff8e8}.subtitle{font-family:'Playfair Display',serif;font-size:clamp(20px,3vw,29px);font-style:italic;color:#71334a}.paw{font-size:30px;color:var(--berry);margin:25px auto}.letter{background:var(--paper);padding:clamp(26px,5vw,55px);margin:36px auto 0;max-width:850px;border:1px solid var(--gold);outline:1px solid #c6a56b;outline-offset:-9px;box-shadow:9px 10px 0 #963e5633;text-align:left;position:relative}.letter h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,40px);margin:0 0 22px;color:var(--wine)}.letter p{font-size:15px;line-height:2;margin:0 0 17px}.letter p:last-child{margin-bottom:0}
+.gallery-section,.video-section{max-width:1100px;margin:85px auto 0}.section-heading{text-align:center;margin-bottom:32px}.section-heading h2{font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,60px);font-weight:700;margin:16px 0 8px;color:var(--wine)}.section-heading p{font-style:italic;color:#71334a;font-weight:600;line-height:1.6}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.tile{position:relative;height:350px;perspective:1200px;border:0;background:transparent;padding:0;cursor:pointer;font-family:inherit;text-align:left;min-width:0}.tile-inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.75,.2,1);border-radius:8px;box-shadow:0 8px 0 #9c795344,0 14px 24px #45092022}.tile.flipped .tile-inner{transform:rotateY(180deg)}.tile:focus-visible{outline:3px solid var(--wine);outline-offset:5px}.tile-front,.tile-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:8px;overflow:hidden}.tile-front{background:var(--paper);border:7px solid var(--paper);outline:1px solid var(--gold);outline-offset:-4px;display:flex;flex-direction:column}.tile-front img{width:100%;height:calc(100% - 68px);object-fit:cover;display:block}.tag{display:flex;flex:1;align-items:center;justify-content:center;flex-direction:column;color:var(--wine);font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.1}.tag:after{content:'↻  CLICK TO MEET ME';font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:1.3px;color:#71334a;margin-top:7px}.missing{display:none;flex:1;align-items:center;justify-content:center;background:#e7c9b1;color:var(--wine)}.tile.no-image .missing{display:flex}.tile-back{transform:rotateY(180deg);background:var(--wine);color:#fff4db;border:5px solid var(--paper);outline:1px solid #d5b77a;outline-offset:-10px;padding:20px 16px 15px;display:flex;flex-direction:column;text-align:center;overflow:auto}.tile:nth-child(4n+2) .tile-back{background:#526343}.tile:nth-child(4n+3) .tile-back{background:#86374e}.tile:nth-child(4n+4) .tile-back{background:#694b37}.back-paw{font-size:12px;letter-spacing:2px;color:#ffe2a4;margin:0 0 6px}.tile-back h3{font-family:'Playfair Display',serif;font-size:29px;line-height:1.1;margin:0 0 13px;color:#fff4db}.tile-back dl{display:grid;gap:6px;margin:0;text-align:left}.tile-back dl div{background:#fff8e8;color:#450920;border-left:3px solid #c7a46a;padding:7px 9px;border-radius:3px}.tile-back dt{font-family:Cinzel,serif;font-size:10px;letter-spacing:.7px;font-weight:800;color:#81394e}.tile-back dd{font-size:13px;font-weight:700;line-height:1.35;margin:3px 0 0;overflow-wrap:anywhere}.flip-hint{margin:auto 0 0;padding-top:9px;font-size:10px;letter-spacing:.6px;color:#fff0cf}.intro .video-section{margin:32px auto 0}.video-frame{max-width:760px;margin:auto;background:var(--paper);border:2px solid var(--gold);padding:10px;box-shadow:8px 8px 0 #963e5633;border-radius:8px}.video-frame video{display:block;width:100%;aspect-ratio:16/9;background:#450920;object-fit:contain;border-radius:4px}.end{text-align:center;margin:65px auto 0;font-family:'Playfair Display',serif;font-style:italic;font-size:21px;color:var(--wine);font-weight:600}footer{text-align:center;padding:25px;background:var(--wine);color:var(--cream);font-size:12px}
+#backToTop{position:fixed;right:35px;bottom:55px;width:90px;height:90px;padding:0;border:0;background:transparent;cursor:pointer;z-index:9999;opacity:0;visibility:hidden;transform:translateY(16px);transition:.3s}#backToTop.show{opacity:1;visibility:visible;transform:translateY(0)}#backToTop:hover{transform:translateY(-7px) scale(1.06)}#backToTop img{width:100%;height:100%;object-fit:contain}#backToTop:focus-visible{outline:3px solid var(--wine)}
+@media(max-width:950px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:650px;margin:auto}}@media(max-width:480px){.page{padding:50px 12px 70px;background-attachment:scroll}.gallery{gap:12px}.tile{height:340px}.tile-back{padding:16px 9px 12px}.tile-back h3{font-size:23px}.tile-back dd{font-size:12px}.tag{font-size:21px}#backToTop{width:72px;height:72px;right:18px;bottom:28px}}@media(prefers-reduced-motion:reduce){.tile-inner{transition:none}html{scroll-behavior:auto}}
+</style></head><body><nav><a href="index.html">Home</a><a href="aboutme.html">About Me</a><a href="education.html">Education</a><a href="family.html">My Family</a><a href="pet.html">My Pet</a><a href="series.html">Series/Movies</a><a href="interest.html">Interest</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact Me</a></nav><main class="page"><section class="intro"><div class="eyebrow">✦ A LOVE WRITTEN IN PAW PRINTS ✦</div><h1>MY PET</h1><div class="subtitle">My best friends. My comfort. My safe place.</div><div class="paw">♡ 🐾 ♡</div><section class="video-section"><div class="section-heading"><div class="eyebrow">01 / MEMORIES IN MOTION</div><h2>Little Paws, Big Memories</h2><p>A little collection of moments worth keeping. ♡</p></div><div class="video-frame"><video controls playsinline preload="metadata"><source src="mypet/1.mp4" type="video/mp4">Your browser does not support video playback.</video></div></section><article class="letter"><h2>My Little Safe Place</h2><p>They may be just cats to some people, but to me, they are so much more. They are my best friends, my comfort, and my safe place. In a world that can sometimes feel overwhelming, their presence brings me a kind of peace that words cannot fully describe.</p><p>They never need to say anything to make me feel better. Sometimes, just having them beside me is enough. Each of them has a different personality, a different story, and a special place in my heart. Some are playful, some are quiet, and some simply love being close.</p><p>No matter how much time passes, the memories we share will always be a part of me. Their little paws have left footprints on my heart that will never fade.</p></article></section><section class="gallery-section"><div class="section-heading"><div class="eyebrow">02 / THE LITTLE FACES I LOVE</div><h2>Meet My Little Ones</h2><p>Eight moments, countless memories. Click each photograph to flip and meet them. ♡</p></div><div class="gallery" id="petGallery"></div></section>
+<p class="end">“Home has always felt a little warmer with paws in it.”</p></main><footer>© 2026 Personal Website ♡</footer><button id="backToTop" type="button" aria-label="Back to Top" title="Back to Top"><img src="image/flower_button_transparent.png" alt=""></button><script>
+// EDIT YOUR PETS HERE: change the names, years, genders, foods and image filenames.
+// Keep the commas and quotation marks so every photo remains clickable.
+const pets=[
+  {name:'Sushi',year:'2020-2024',gender:'Male',food:'Whiskas Grilled Fish (wetfood)',image:'mypet/sushi.jpeg'},
+  {name:'Oli',year:'2025-until now',gender:'Male',food:'Raw meet',image:'mypet/oli.jpeg'},
+  {name:'Otam',year:'2025-until now',gender:'Male',food:'Everything',image:'mypet/otam.jpeg'},
+  {name:'Jack',year:'2014-2022',gender:'Male',food:'Vegetables & Carrot',image:'mypet/jack.jpeg'},
+  {name:'Ola',year:'2025-2026',gender:'Male',food:'Anchoives & sheeba stick',image:'mypet/ola.jpeg'},
+  {name:'Mei',year:'2024-2025',gender:'Female',food:'Chicken',image:'mypet/mei.jpeg'},
+  {name:'Khenit',year:'2025-until now',gender:'Male',food:'Every other cat favourite food',image:'mypet/khenit.jpeg'},
+  {name:'Monjo',year:'2019-2026',gender:'Female',food:'Goat milk, Nestum, Ice cream & Sheeba stick',image:'mypet/monjo.jpeg'}
+];
+const gallery=document.getElementById('petGallery');
+pets.forEach((pet,i)=>{
+  const tile=document.createElement('button');
+  tile.type='button';tile.className='tile';
+  tile.setAttribute('aria-label','Flip card to read about '+pet.name);
+  tile.setAttribute('aria-pressed','false');
+  const inner=document.createElement('span');inner.className='tile-inner';
+  const front=document.createElement('span');front.className='tile-front';
+  const img=document.createElement('img');img.src=pet.image;img.alt=(pet.name || 'My Little One');img.loading='lazy';
+  img.onerror=()=>{tile.classList.add('no-image');img.style.display='none'};
+  const missing=document.createElement('span');missing.className='missing';
+  missing.textContent='🐾 Add Photo '+String(i+1).padStart(2,'0');
+  const tag=document.createElement('span');tag.className='tag';tag.textContent=(pet.name || 'My Little One');
+  front.append(img,missing,tag);
+  const back=document.createElement('span');back.className='tile-back';
+  // Text is added safely, so names and descriptions can contain punctuation.
+  const paw=document.createElement('span');paw.className='back-paw';paw.textContent='✦ PET PROFILE · '+String(i+1).padStart(2,'0')+' ✦';
+  const heading=document.createElement('h3');heading.textContent=(pet.name || 'My Little One');
+  const dl=document.createElement('dl');
+  [['Year',pet.year],['Gender',pet.gender],['Favourite Food',pet.food]].forEach(([label,value])=>{
+    const row=document.createElement('div');const dt=document.createElement('dt');const dd=document.createElement('dd');
+    dt.textContent=label;dd.textContent=value;row.append(dt,dd);dl.append(row);
+  });
+  const hint=document.createElement('span');hint.className='flip-hint';hint.textContent='↶ Click to see photo';
+  back.append(paw,heading,dl,hint);inner.append(front,back);tile.append(inner);
+  tile.addEventListener('click',()=>{
+    const flipped=tile.classList.toggle('flipped');
+    tile.setAttribute('aria-pressed',String(flipped));
+    tile.setAttribute('aria-label',(flipped?'Flip back to photo of ':'Flip card to read about ')+pet.name);
+  });
+  gallery.append(tile);
+});
+
+const topButton=document.getElementById('backToTop');function updateTop(){topButton.classList.toggle('show',window.scrollY>200)}window.addEventListener('scroll',updateTop,{passive:true});topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));updateTop();</script>
+<script src="audio/music.js"></script>
+</body></html>
