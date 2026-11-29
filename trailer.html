@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Watch Trailer | Personal Website</title><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet"><style>
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {margin:0;background-color:#F9DBBD;color:#450920;font-family:'DM Sans',sans-serif}
+/* SAME NAVIGATION AS HOMEPAGE */
+nav {
+    background-color: #450920;
+    padding: 28px 15px;
+    text-align: center;
+    border-bottom: 4px solid #DA627D;
+}
+
+nav a {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #F9DBBD;
+    text-decoration: none;
+    margin: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA5AB;
+    text-shadow: 0 0 12px rgba(255,165,171,0.6);
+    transform: translateY(-3px);
+}
+
+/* MAIN BACKGROUND */
+.page-background {
+    background-image:
+        linear-gradient(
+            rgba(69, 9, 32, 0.70),
+            rgba(128, 15, 47, 0.65)
+        ),
+        url("background/background3.jpg");
+
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeatt: repeat-y;
+    background-attachment: scroll;
+}
+
+/* PAGE TITLE */
+.page-header {
+    text-align: center;
+    padding: 85px 20px 55px;
+}
+
+.small-label {
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    color: #FFA5AB;
+    text-transform: uppercase;
+}
+
+.page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 76px);
+    color: #F9DBBD;
+    margin: 15px 0;
+    line-height: 1.1;
+}
+
+.page-header p {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #FFA5AB;
+}
+
+/* CONTENT WRAPPER */
+.container {
+    width: min(1100px, 92%);
+    margin: auto;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: #450920;
+    padding: 27px;
+    text-align: center;
+    color: #F9DBBD;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+/* UNIQUE SERIES / MOVIES LAYOUT */
+.intro {max-width:760px;margin:0 auto 54px;padding:28px 34px;background:#FFF0E3;border-left:5px solid #DA627D;box-shadow:8px 8px 0 rgba(218,98,125,.35);text-align:center}
+.intro h2,.collection h2 {font-family:'Playfair Display',serif;color:#450920}
+.intro p {line-height:1.8;margin-bottom:0}
+.collection {margin-bottom:68px;padding:34px 32px 42px;background:#FFF0E3;border-radius:8px;box-shadow:10px 10px 0 rgba(218,98,125,.35)}
+.collection-heading {text-align:center;margin-bottom:35px}
+.collection-heading .chapter {font-family:'Cinzel',serif;color:#A53860;font-size:12px;letter-spacing:3px;font-weight:700}
+.collection h2 {font-size:clamp(28px,4vw,42px);margin:12px 0}
+.movie-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px;max-width:870px;margin:0 auto}
+.movie-card {width:100%;max-width:215px;margin:0 auto;text-align:center;padding:15px 12px 18px;background:#F9DBBD;border:1px solid #DA627D;border-radius:12px;box-shadow:4px 5px 0 rgba(165,56,96,.18)}
+.movie-card img {display:block;width:120px;height:180px;object-fit:cover;margin:0 auto 15px;border-radius:7px;background:#E8B8B3;color:#450920;font-size:12px}
+.movie-card h3 {font-family:'Playfair Display',serif;font-size:17px;line-height:1.35;min-height:46px;margin:0 0 10px}
+.rating {font-size:12px;font-weight:700;color:#A53860;margin:0 0 12px}
+.rating span {font-size:18px;letter-spacing:1px;white-space:nowrap}
+.review {font-size:12px;line-height:1.65;margin:0;text-align:left}
+.closing {text-align:center;color:#FFA5AB;font-family:'Playfair Display',serif;font-style:italic;font-size:22px;padding:5px 15px}
+@media(max-width:700px) {nav {padding:15px 8px}nav a {font-size:11px;margin:7px}.page-background {background-attachment:scroll}.page-header {padding:60px 15px 45px}.collection {padding:26px 12px}.movie-grid {gap:20px 8px}.movie-card {padding:10px 6px}.movie-card img {width:min(100%,120px);height:auto;aspect-ratio:2/3}.movie-card h3 {font-size:13px;min-height:55px}.rating,.review {font-size:11px}.rating span {font-size:14px}.intro {padding:24px 18px}}
+@media(max-width:420px) {.movie-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* FLOATING FLOWER BACK TO TOP */
+#backToTop {
+    position: fixed;
+    right: 35px;
+    bottom: 55px;
+    width: 90px;
+    height: 90px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px);
+    transition: opacity .3s ease, visibility .3s ease, transform .3s ease;
+}
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+#backToTop:hover { transform: translateY(-7px) scale(1.06); }
+#backToTop:focus-visible { outline: 3px solid #FFA5AB; outline-offset: 4px; }
+#backToTop img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 600px) {
+    #backToTop { width: 72px; height: 72px; right: 18px; bottom: 28px; }
+}
+
+nav {
+    padding: 28px 15px;
+    border-bottom-width: 4px;
+}
+
+nav a {
+    font-size: 13px;
+    margin: 8px 12px;
+    letter-spacing: 1.2px;
+}
+.trailer-link{display:block;position:relative;width:min(100%,120px);margin:0 auto 15px;border-radius:7px;overflow:hidden;aspect-ratio:2/3}.movie-card .trailer-link img{width:100%;height:100%;margin:0}.trailer-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#450920bb;color:#F9DBBD;font-size:32px;opacity:0;transition:opacity .25s}.trailer-overlay small{font-size:10px;font-weight:700;letter-spacing:1px}.trailer-link:hover .trailer-overlay,.trailer-link:focus-visible .trailer-overlay{opacity:1}.trailer-link:focus-visible{outline:3px solid #A53860;outline-offset:3px}@media(hover:none){.trailer-overlay{inset:auto 0 0;opacity:1;font-size:15px;padding:5px;gap:2px}.trailer-overlay small{font-size:8px}}
+
+body{background:#F5D5D8}.trailer-page{width:min(950px,92%);margin:55px auto 75px;text-align:center}.trailer-page h1{font-family:'Playfair Display',serif;font-size:clamp(30px,5vw,56px);margin:15px 0 30px}.trailer-page .small-label{color:#A53860}.player{background:#FFF0E3;padding:clamp(10px,3vw,25px);border:1px solid #DA627D;border-radius:10px;box-shadow:8px 8px 0 #A5386033}.player iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#450920;border-radius:5px}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:26px}.actions a{background:#450920;color:#F9DBBD;padding:13px 20px;border-radius:5px;text-decoration:none;font-size:13px}.actions a:hover{background:#A53860}.hint{font-size:13px;line-height:1.7} </style></head><body><nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Family</a>
+    <a href="pet.html">My Pet</a>
+    <a href="series.html">Series/Movies</a>
+    <a href="interest.html">Interest</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Me</a>
+</nav><main class="trailer-page"><div class="small-label">✦ MY LITTLE CINEMATIC UNIVERSE ✦</div><h1 id="film">Watch Trailer</h1><div class="player"><iframe id="video" title="YouTube trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="hint" id="hint">If the embedded trailer cannot play, use the YouTube link below.</p><div class="actions"><a href="series.html">← Back to Series / Movies</a><a id="youtube" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div></main><footer>&copy; 2026 Personal Website ♡</footer><script>const films={"CzcGwB7qat8": "The Princess Diaries", "2ZMGk_Ml1fc": "How to Lose a Guy in 10 Days", "NdYXF6JESPc": "Wild Child", "PMAhVpgzmRU": "The Parent Trap", "5h9VDUNtoto": "Home Alone 2: Lost in New York", "ftSY4DW5tEk": "Uptown Girls", "z66fazyp3-M": "Hometown Cha-Cha-Cha", "rEBdY6OHJVI": "Lovely Runner", "a_1Tf3Rhf6E": "Extraordinary You", "VBK6ciLtd1I": "Gilmore Girls", "FStMMcj-RiA": "Young Sheldon"};const id=new URLSearchParams(location.search).get('v');if(Object.prototype.hasOwnProperty.call(films,id)){document.getElementById('film').textContent=films[id];document.title=films[id]+' | Trailer';const frame=document.getElementById('video');frame.title=films[id]+' trailer';frame.src='https://www.youtube.com/embed/'+id;document.getElementById('youtube').href='https://www.youtube.com/watch?v='+id;}else{document.querySelector('.player').hidden=true;document.getElementById('youtube').hidden=true;document.getElementById('hint').textContent='Please select a poster from the Series / Movies page.';}</script></body></html>

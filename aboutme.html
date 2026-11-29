@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #F9DBBD;
+    color: #450920;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* SAME NAVIGATION AS HOMEPAGE */
+nav {
+    background-color: #450920;
+    padding: 28px 15px;
+    text-align: center;
+    border-bottom: 4px solid #DA627D;
+}
+
+nav a {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #F9DBBD;
+    text-decoration: none;
+    margin: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA5AB;
+    text-shadow: 0 0 12px rgba(255,165,171,0.6);
+    transform: translateY(-3px);
+}
+
+/* MAIN BACKGROUND */
+.page-background {
+    background-image: url("background/background15.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-bottom: 75px;
+}
+
+/* PAGE TITLE */
+.page-header {
+    text-align: center;
+    padding: 85px 20px 55px;
+}
+
+.small-label {
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: 700;
+
+    color: #450920;
+    text-transform: uppercase;
+    text-shadow: 0 1px 2px #FFE4D4;
+}
+
+.page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 76px);
+
+    color: #450920;
+    margin: 15px 0;
+    line-height: 1.1;
+    text-shadow: 0 2px 0 #F9DBBD, 0 5px 16px rgba(69,9,32,.18);
+}
+
+.page-header p {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-style: italic;
+
+    color: #450920;
+    font-weight: 600;
+    text-shadow: 0 1px 2px #FFE4D4;
+}
+
+/* CONTENT WRAPPER */
+.container {
+    width: min(1100px, 92%);
+    margin: auto;
+}
+
+/* PHOTO SLIDER */
+.slider-section {
+    text-align: center;
+    margin-bottom: 85px;
+}
+
+.section-number {
+    color: #FFF4DB;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    background: #450920;
+    font-weight: 800;
+    display: inline-block;
+    padding: 12px 24px;
+    border: 2px solid #E8C79D;
+    border-radius: 4px;
+    box-shadow: 0 5px 14px rgba(69,9,32,.25);
+    max-width: 100%;
+    line-height: 1.7;
+}
+
+.slider-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.photo-frame {
+    background: #A53860;
+    border: 9px solid #F9DBBD;
+    border-radius: 42px 18px 42px 18px;
+    padding: 12px;
+    width: min(420px, 72vw);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.35);
+}
+
+.photo-frame img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 30px 12px 30px 12px;
+    background: #FFA5AB;
+}
+
+.arrow {
+    border: 2px solid #FFA5AB;
+    background: #450920;
+    color: #F9DBBD;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 27px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background: #DA627D;
+    transform: scale(1.08);
+}
+
+.photo-counter {
+    color: #450920;
+    margin-top: 22px;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.slider-caption {
+    color: #450920;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    margin-top: 12px;
+    font-weight: 600;
+    text-shadow: 0 1px 2px #FFE4D4;
+}
+
+/* SCRAPBOOK PAPER */
+.paper {
+    background: #FFF0E3;
+    padding: 48px;
+    border-radius: 8px;
+    box-shadow: 12px 12px 0 rgba(69,9,32,0.22);
+    margin-bottom: 75px;
+    position: relative;
+}
+
+.paper::before {
+    content: "";
+    position: absolute;
+    top: -13px;
+    left: 45%;
+    width: 95px;
+    height: 27px;
+    background: rgba(255,165,171,0.65);
+    transform: rotate(-5deg);
+}
+
+.chapter {
+    font-family: 'Cinzel', serif;
+
+    color: #80203F;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.paper h2,
+.feature h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 46px);
+    margin: 12px 0 22px;
+    color: #450920;
+}
+
+.paper p,
+.feature p {
+    font-size: 16px;
+    line-height: 2;
+    margin: 0 0 17px;
+}
+
+/* PERSONAL FACTS */
+.facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.fact {
+    background: #F7D5CF;
+    padding: 22px 15px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #DA627D;
+}
+
+.fact strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.fact span {
+    font-size: 12px;
+
+    color: #80203F;
+    font-weight: 700;
+}
+
+/* EDITORIAL TWO-COLUMN LAYOUT */
+.editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    margin-bottom: 75px;
+}
+
+.feature {
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 8px 8px 0 rgba(69,9,32,0.25);
+}
+
+.favourites {
+    background: #F7D5CF;
+    transform: rotate(-1deg);
+}
+
+.journey {
+    background: #F9DBBD;
+    transform: rotate(1deg);
+}
+
+.feature h2 {
+    font-size: 34px;
+}
+
+.decorative-quote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.6;
+    margin-top: 25px;
+    border-left: 4px solid #A53860;
+    padding-left: 18px;
+}
+
+/* FRIENDSHIP SECTION */
+.friendship {
+    background: #F9DBBD;
+    border: 3px double #A53860;
+    padding: 55px;
+    border-radius: 120px 12px 12px 12px;
+}
+
+.friendship h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    margin: 15px 0 25px;
+}
+
+.friendship p {
+    font-size: 16px;
+    line-height: 2;
+}
+
+.closing {
+    text-align: center;
+
+    color: #450920;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 23px;
+    padding: 65px 15px 5px;
+    font-weight: 600;
+    text-shadow: 0 1px 2px #FFE4D4;
+}
+
+/* FOOTER */
+footer {
+    background-color: #450920;
+    padding: 27px;
+    text-align: center;
+    color: #F9DBBD;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    nav {
+        padding: 15px 8px;
+    }
+
+    nav a {
+        font-size: 11px;
+        margin: 7px;
+    }
+
+    .page-background {
+        background-attachment: scroll;
+    }
+
+    .page-header {
+        padding: 60px 15px 45px;
+    }
+
+    .slider-layout {
+        gap: 8px;
+    }
+
+    .photo-frame {
+        width: min(340px, 70vw);
+        padding: 7px;
+        border-width: 5px;
+    }
+
+    .photo-frame img {
+        height: 310px;
+    }
+
+    .arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        flex-shrink: 0;
+    }
+
+    .paper {
+        padding: 32px 22px;
+    }
+
+    .facts {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .editorial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        padding: 30px 25px;
+    }
+
+    .friendship {
+        padding: 35px 25px;
+        border-radius: 65px 12px 12px 12px;
+    }
+}
+
+/* AUTOMATIC PHOTO MARQUEE */
+.photo-marquee {
+    width: 100%;
+    padding: 20px 0 35px;
+}
+.photo-marquee .photo-frame {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 12px;
+}
+/* PERSONAL VIDEO */
+.video-section {
+    margin-top: 75px;
+    text-align: center;
+}
+.video-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 46px);
+
+    color: #450920;
+    margin: 15px 0 25px;
+    text-shadow: 0 2px 0 #F9DBBD;
+}
+.video-frame {
+    width: min(720px, 100%);
+    margin: auto;
+    background: #A53860;
+    border: 9px solid #F9DBBD;
+    border-radius: 24px;
+    padding: 12px;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.35);
+}
+.video-frame iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+    background: #450920;
+}
+
+
+/* FLOATING FLOWER BACK TO TOP */
+#backToTop {position:fixed;right:35px;bottom:55px;width:90px;height:90px;padding:0;border:0;background:transparent;cursor:pointer;z-index:9999;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .3s,visibility .3s,transform .3s;}
+#backToTop.show {opacity:1;visibility:visible;transform:translateY(0);}
+#backToTop:hover {transform:translateY(-7px) scale(1.06);}
+#backToTop:focus-visible {outline:3px solid #FFA5AB;outline-offset:4px;}
+#backToTop img {display:block;width:100%;height:100%;object-fit:contain;}
+@media(max-width:600px){#backToTop{width:72px;height:72px;right:18px;bottom:28px;}}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Family</a>
+    <a href="pet.html">My Pet</a>
+    <a href="series.html">Series/Movies</a>
+    <a href="interest.html">Interest</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Me</a>
+</nav>
+
+<div class="page-background">
+
+    <!-- TITLE -->
+    <header class="page-header">
+        <div class="small-label">
+            ✦ GET TO KNOW ME ✦
+        </div>
+
+        <h1>ABOUT ME</h1>
+
+        <p>A little glimpse into my world</p>
+    </header>
+
+    <main class="container">
+
+        <!-- PHOTO SLIDER -->
+        <section class="slider-section">
+            <div class="section-number">
+                01 — MOMENTS THROUGH MY LENS
+            </div>
+
+            <marquee class="photo-marquee" direction="left" scrollamount="4" onmouseover="this.stop()" onmouseout="this.start()">
+                <div class="photo-frame"><img src="image/pic1.jpeg" alt="Personal photo 1"></div>
+                <div class="photo-frame"><img src="image/pic2.jpeg" alt="Personal photo 2"></div>
+                <div class="photo-frame"><img src="image/pic3.jpeg" alt="Personal photo 3"></div>
+                <div class="photo-frame"><img src="image/pic4.jpeg" alt="Personal photo 4"></div>
+                <div class="photo-frame"><img src="image/pic5.jpg" alt="Personal photo 5"></div>
+                <div class="photo-frame"><img src="image/pic6.jpg" alt="Personal photo 6"></div>
+                <div class="photo-frame"><img src="image/pic7.jpg" alt="Personal photo 7"></div>
+                <div class="photo-frame"><img src="image/pic8.jpg" alt="Personal photo 8"></div>
+            </marquee>
+
+            <p class="slider-caption">
+                Eight little moments, one beautiful story.
+            </p>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="paper">
+            <div class="chapter">CHAPTER 01 — INTRODUCTION</div>
+            <h2>Hello, I'm Nabihah!</h2>
+
+            <p>
+                My full name is Nabihah binti Sulaiman.
+                My family, relatives, and friends know me
+                by different nicknames. Some call me Nabihah,
+                my close friends call me Nab, while others
+                call me Bihah. My father has his own special
+                nickname for me, which is Biah.
+            </p>
+
+            <p>
+                I am 20 years old and was born on 17 May 2006,
+                a Wednesday, in Kuala Lumpur. Interestingly,
+                I share the same birthday with my niece,
+                who was born on 17 May 2026.
+            </p>
+
+            <p>
+                I am originally from Selangor and currently
+                live in Kajang. Before moving there in 2009,
+                my family and I lived in Taman Hillview, Ampang.
+            </p>
+
+            <p>
+                I come from a family of five siblings.
+                I am the fourth child and the youngest daughter,
+                with two older brothers, one older sister,
+                and one younger brother.
+            </p>
+
+            <div class="facts">
+                <div class="fact">
+                    <strong>20</strong>
+                    <span>YEARS OLD</span>
+                </div>
+
+                <div class="fact">
+                    <strong>17 MAY</strong>
+                    <span>MY BIRTHDAY</span>
+                </div>
+
+                <div class="fact">
+                    <strong>SELANGOR</strong>
+                    <span>MY HOMETOWN</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAVOURITES AND JOURNEY -->
+        <div class="editorial-grid">
+
+            <section class="feature favourites">
+                <div class="chapter">
+                    CHAPTER 02 — LITTLE FAVOURITES
+                </div>
+
+                <h2>Things I Love ♡</h2>
+
+                <p>
+                    Everyone has their favourite food, and
+                    so do I! I love sambal hijau with
+                    anchovies and petai, as well as popis,
+                    which are delicious banana spring rolls.
+                    I have many favourite foods, but these
+                    are the ones I enjoy most often.
+                </p>
+
+                <p>
+                    My friends know me as the
+                    "Subway Cookies Girl" because I always
+                    repurchase the same flavour and usually
+                    buy a bundle of six cookies.
+                </p>
+
+                <p>
+                    My favourite singer is Taylor Swift.
+                    Two songs I especially love are
+                    Back to December and London Boy.
+                    Listening to her music makes me happy
+                    and helps me relax during my free time.
+                </p>
+            </section>
+
+            <section class="feature journey">
+                <div class="chapter">
+                    CHAPTER 03 — MY JOURNEY
+                </div>
+
+                <h2>Dreams & Ambitions</h2>
+
+                <p>
+                    When I was younger, I dreamed of
+                    becoming a doctor. However, as I grew
+                    older, I realised that Library Informatics
+                    suited my interests and personality better.
+                </p>
+
+                <p>
+                    I do not see this as giving up on my
+                    childhood dream. Instead, I see it as
+                    discovering a career path that is
+                    more suitable for me.
+                </p>
+
+                <p>
+                    I hope to build a meaningful future
+                    in the library field and continue
+                    growing through new experiences.
+                </p>
+
+                <div class="decorative-quote">
+                    "Sometimes, a different path leads
+                    to the right destination."
+                </div>
+            </section>
+
+        </div>
+
+        <!-- FRIENDSHIP -->
+        <section class="friendship">
+            <div class="chapter">
+                CHAPTER 04 — SPECIAL PEOPLE
+            </div>
+
+            <h2>A Friendship I Treasure ♡</h2>
+
+            <p>
+                I do not have many close friends, but
+                I have one special friend named Miera.
+                Although some people may find it unusual
+                for a 20-year-old girl to have only a few
+                close friends, I believe that trust
+                takes time to build.
+            </p>
+
+            <p>
+                Miera was actually my manager when I worked
+                at Klinik Anda. Over time, we became close
+                friends who shared our problems, supported
+                each other, and genuinely cared for one another.
+            </p>
+
+            <p>
+                She was a master's student at Universiti
+                Malaya (UM) in the Faculty of Engineering.
+                I am grateful to have met her because
+                she has taught me so many new things.
+            </p>
+
+            <p>
+                For example, she helped me learn how to
+                dress properly and choose blusher and
+                lipstick shades that suit me.
+                Thanks to her, I have become more confident
+                in choosing my outfits and makeup.
+                I truly appreciate having someone
+                like her in my life.
+            </p>
+        </section>
+
+        <!-- PERSONAL VIDEO -->
+        <section class="video-section">
+            <div class="section-number">02 — MEMORIES IN MOTION</div>
+            <h2>A Little Film of My Life ♡</h2>
+            <div class="video-frame">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/uv4VrYKmF-U?si=9FPYydXQGVRlndm0" title="A Little Film of My Life" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <p class="slider-caption">Little moments worth remembering.</p>
+        </section>
+
+        <div class="closing">
+            ✦ Every little chapter makes me who I am. ✦
+        </div>
+
+    </main>
+</div>
+
+<footer>
+    &copy; 2026 Personal Website ♡
+</footer>
+
+
+
+
+<button id="backToTop" type="button" title="Back to Top" aria-label="Back to Top"><img src="image/flower_button_transparent.png" alt=""></button>
+<script>
+(function(){
+ const button=document.getElementById('backToTop');
+ function updateButton(){button.classList.toggle('show',window.scrollY>200);}
+ window.addEventListener('scroll',updateButton,{passive:true});
+ button.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+ updateButton();
+})();
+</script>
+<script src="audio/music.js"></script>
+</body>
+</html>

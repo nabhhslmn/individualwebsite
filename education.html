@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Education | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet"><style>
+:root{--wine:#450920;--berry:#A53860;--rose:#DA627D;--blush:#FFA5AB;--cream:#F9DBBD;--paper:#FFF0E3}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--wine);font-family:'DM Sans',sans-serif}nav{background:var(--wine);padding:28px 15px;text-align:center;border-bottom:4px solid var(--rose)}nav a{display:inline-block;font-family:Cinzel,serif;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;color:var(--cream);text-decoration:none;margin:8px 12px;transition:.3s}nav a:hover{color:var(--blush);text-shadow:0 0 12px #ffa5ab99;transform:translateY(-3px)}.page-background{min-height:100vh;
+background-image:url('background/background10.jpg');background-size:cover;background-position:center;
+background-attachment:fixed;padding-bottom:85px}.page-header{text-align:center;padding:85px 20px 55px}.small-label{font-size:12px;letter-spacing:5px;
+font-weight:700;color:var(--blush);text-transform:uppercase}.page-header h1{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,76px);color:var(--cream);margin:15px 0;line-height:1.1}.page-header p{font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:var(--blush)}.intro{max-width:780px;margin:0 auto 30px;text-align:center;color:var(--cream);line-height:1.8;padding:0 22px}.intro strong{color:var(--blush)}.eras{width:min(1160px,94%);margin:0 auto;display:flex;flex-direction:column;gap:16px}.era{height:145px;position:relative;perspective:1800px;filter:drop-shadow(0 5px 7px #45092040);transition:height .65s cubic-bezier(.22,1,.36,1);cursor:pointer;outline:none}.era:hover:not(.flipped),.era:focus-visible:not(.flipped){height:188px}.era.flipped{height:515px}.era-core{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.2,1)}.era.flipped .era-core{transform:rotateX(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}.front{display:flex;align-items:center;gap:28px;padding:18px clamp(20px,5vw,70px);isolation:isolate;border:1px solid #B28B55;border-left:5px solid #B28B55;border-radius:8px;box-shadow:inset 0 0 0 3px #ffffff55}.front:after{display:none}.era:nth-child(1) .front{background:#FFF3DF;color:var(--wine)}.era:nth-child(2) .front{background:#F2C5CE;color:var(--wine)}.era:nth-child(3) .front{background:#E1E8D1;color:var(--wine)}.era:nth-child(4) .front{background:#F1D6AE;color:var(--wine)}.number{font-family:'Playfair Display',serif;font-size:clamp(65px,10vw,145px);font-weight:700;letter-spacing:-9px;line-height:1;opacity:.25;min-width:170px}.era-label{flex:1;min-width:0}.eyebrow{font-size:10px;letter-spacing:3px;font-weight:700;text-transform:uppercase}.era-label h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4.2vw,57px);line-height:1.06;margin:6px 0}.era-label p{font-family:'DM Sans',sans-serif;font-size:12px;letter-spacing:1px;margin:0}.front-logo{width:98px;height:98px;flex:0 0 98px;
+object-fit:contain;
+background:#fff9;
+border-radius:50%;
+padding:12px;
+border:1px solid currentColor}.prompt{font-size:10px;letter-spacing:2px;text-transform:uppercase;writing-mode:vertical-rl;opacity:.8}.back{transform:rotateX(180deg);background:var(--paper);color:var(--wine);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}.era:nth-child(2) .back{background:#F7D5CF}.era:nth-child(3) .back{background:#DCE5D1}.era:nth-child(4) .back{background:#F9DBBD}.story{padding:clamp(20px,3.8vw,52px);overflow:auto;min-height:0}.story .eyebrow{color:var(--berry)}.story h2{font-family:'Playfair Display',serif;font-size:clamp(25px,3vw,42px);margin:12px 0}.story p{font-size:14px;line-height:1.85;max-width:550px}.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.facts span{border:1px solid #a5386066;border-radius:100px;padding:9px 12px;font-size:11px;font-weight:700;letter-spacing:.4px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px;background:var(--wine)}.photos figure{margin:0;position:relative;min-width:0;min-height:0;overflow:hidden;background:#8e4a61}.photos img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}.photos figure:hover img{transform:scale(1.025)}.photos figcaption{position:absolute;left:10px;bottom:10px;font-size:10px;letter-spacing:1px;color:white;background:#450920b8;padding:7px 9px}.closing{width:min(950px,92%);margin:85px auto 0;text-align:center;color:var(--cream)}.closing .line{width:85px;height:2px;background:var(--blush);margin:0 auto 28px}.closing h2{font-family:'Playfair Display',serif;font-size:clamp(29px,4vw,50px);margin:12px 0}.closing p{line-height:1.8;color:var(--cream)}footer{background:var(--wine);padding:27px;text-align:center;color:var(--cream);font-size:13px;letter-spacing:1px}@media(max-width:700px){nav{padding:15px 8px}nav a{font-size:11px;margin:7px}.page-background{background-attachment:scroll}.page-header{padding:60px 15px 35px}.eras{gap:7px}.era{height:132px}.era:hover:not(.flipped){height:132px}.era.flipped{height:690px}.front{gap:10px;padding:14px}.number{font-size:58px;letter-spacing:-4px;min-width:68px}.front-logo{width:58px;height:58px;flex-basis:58px;padding:7px}.era-label h2{font-size:clamp(22px,5vw,33px)}.eyebrow{font-size:9px;letter-spacing:1.6px}.prompt{display:none}.back{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) 245px}.story{padding:20px}.story p{font-size:13px;line-height:1.7}.photos{padding:8px;gap:8px}.closing{margin-top:55px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* FLOWER BACK TO TOP BUTTON */
+#backToTop {
+    position: fixed;
+    bottom: 65px;
+    right: 45px;
+    width: 90px;
+    height: 90px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.3s ease;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#backToTop:hover {
+    transform: translateY(-8px) scale(1.08);
+}
+
+#backToTop img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* EDUCATION PAGE BACKGROUND */
+.page-background {
+    background-image: url('background/background10.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* EDUCATION VIDEO MEMORIES */
+.video-memories{width:min(1160px,94%);margin:55px auto 0;padding:clamp(22px,4vw,48px);background:#FFF3DF;color:var(--wine);border:1px solid #B28B55;border-radius:8px;box-shadow:0 10px 24px #45092035;text-align:center;}
+.video-memories .small-label{color:var(--berry);}
+.video-memories h2{font-family:'Playfair Display',serif;font-size:clamp(29px,4vw,50px);margin:12px 0;}
+.video-memories p{font-size:16px;line-height:1.8;}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:25px;}
+.video-grid figure{margin:0;padding:10px;background:#E6C5A5;border-radius:8px;}
+.video-grid video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#450920;border-radius:4px;}
+.video-grid figcaption{font-size:12px;letter-spacing:1px;padding:12px 4px 4px;}
+.page-header h1,.page-header p,.page-header .small-label,.intro,.closing{text-shadow:0 2px 5px #450920,0 0 12px #45092055;}
+.page-header h1,.intro,.closing,.closing p{color:#FFF0E3;}
+.page-header p,.page-header .small-label,.intro strong,.closing .small-label{color:#FFE2D8;}
+@media(max-width:700px){.video-grid{grid-template-columns:1fr;}.page-background{background-attachment:scroll;}}
+
+
+/* Scrapbook redesign */
+.page-background{background-color:#e7bdb8;}
+.page-header h1,.page-header p,.page-header .small-label,.intro,.closing{text-shadow:none;}
+.page-header h1,.intro,.closing,.closing p{color:#450920;}
+.page-header p,.page-header .small-label,.intro strong,.closing .small-label{color:#713047;}
+.eras{width:min(1020px,90%);gap:24px;}
+.era{height:172px;}
+.era:hover:not(.flipped),.era:focus-visible:not(.flipped){height:188px;}
+.era .face{border-radius:12px;box-shadow:0 8px 0 #79534c55,0 14px 24px #45092030;}
+.era .front{padding:18px 32px;gap:24px;border:5px solid #fff4e5;outline:1px solid #aa8060;outline-offset:-10px;}
+.era:nth-child(1) .front{background:#fff3df;color:#450920;}
+.era:nth-child(2) .front{background:#8b3450;color:#fff3df;}
+.era:nth-child(3) .front{background:#536647;color:#fff3df;}
+.era:nth-child(4) .front{background:#f1c3c6;color:#450920;}
+.front:after{display:none;}
+.number{opacity:1;letter-spacing:-5px;min-width:128px;font-size:clamp(65px,8vw,110px);text-align:center;border-right:1px solid currentColor;padding-right:18px;}
+.front-logo{background:#fff9ed;border:3px solid #c6a06c;box-shadow:0 4px 10px #45092033;}
+.prompt{writing-mode:horizontal-tb;letter-spacing:1px;max-width:80px;line-height:1.6;text-align:center;border:1px solid currentColor;padding:8px;border-radius:5px;}
+.era-label h2{margin:8px 0;}
+.video-memories{width:min(1020px,90%);border:5px solid #fff4e5;outline:1px solid #aa8060;outline-offset:-10px;box-shadow:0 8px 0 #79534c55,0 14px 24px #45092030;}
+.closing .line{background:#8b3450;}
+@media(max-width:700px){.eras{gap:16px}.era,.era:hover:not(.flipped),.era:focus-visible:not(.flipped){height:132px}.era.flipped{height:690px}.era .front{padding:14px;gap:10px}.number{font-size:58px;min-width:60px;padding-right:8px;letter-spacing:-4px}.prompt{display:none}.front-logo{border-width:2px}}
+</style>
+</head>
+
+<body>
+
+<nav><a href="index.html">Home</a>
+<a href="aboutme.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">My Family</a>
+<a href="pet.html">My Pet</a>
+<a href="series.html">Series/Movies</a>
+<a href="interest.html">Interest</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact Me</a>
+</nav>
+
+<div class="page-background"><header class="page-header"><div class="small-label">✦ AN ARCHIVE OF BECOMING ✦</div><h1>MY EDUCATION</h1><p>Four eras.
+One story.
+</p></header>
+<p class="intro">Not just the places where I studied, but the chapters that shaped who I am. 
+<br>
+<strong>Choose an era to reveal its memories.</strong></p>
+<main class="eras" id="eras">
+
+<section class="era" tabindex="0" role="button" aria-label="Smart School, click to flip memories" aria-pressed="false"><div class="era-core"><div class="face front"><div class="number">01</div><div class="era-label"><div class="eyebrow">Era One · The Beginning</div><h2>Smart School</h2><p>KINDERGARTEN· AGES 5–6</p></div><img class="front-logo" src="education/smartkids.jpg" alt="Smart School logo"><div class="prompt">Click to discover ↗</div></div><div class="face back"><div class="story"><div class="eyebrow">01 / My first chapter</div><h2>Where It All Began</h2><p>My educational journey began at Smart School, where I attended kindergarten from the age of five to six. It was the beginning of my learning journey and my first experience of school life.</p><div class="facts"><span>Kindergarten</span><span>Ages 5–6</span></div></div><div class="photos"><figure><img src="education/tadika1.jpg" alt="Smart School memory one">
+<figcaption>MEMORY 01</figcaption>
+</figure><figure><img src="education/tadika2.jpeg" alt="Smart School memory two">
+<figcaption>MEMORY 02</figcaption></figure></div></div></div></section>
+<section class="era" tabindex="0" role="button" aria-label="SK Kantan Permai, click to flip memories" aria-pressed="false"><div class="era-core"><div class="face front"><div class="number">02</div><div class="era-label"><div class="eyebrow">Era Two · The Foundation</div><h2>SK Kantan Permai</h2><p>PRIMARY SCHOOL · SKKP</p></div><img class="front-logo" src="education/skkp.jpg" alt="SK Kantan Permai logo"><div class="prompt">Click to discover ↗</div></div><div class="face back"><div class="story"><div class="eyebrow">02 / Growing together</div><h2>The Foundation Years</h2><p>I continued my primary education at SK Kantan Permai (SKKP), where I completed UPSR and achieved 4As out of 6 subjects.</p><p>During year six, I served as a Peer Support Leader (Pembimbing Rakan Sebaya, PRS). This experience taught me the importance of helping others, taking responsibility and supporting my fellow students.</p><div class="facts"><span>UPSR · 4As / 6 Subjects</span><span>Peer Support Leader · PRS</span></div></div><div class="photos"><figure><img src="education/sk2.jpg" alt="SKKP memory one"><figcaption>MEMORY 01</figcaption></figure><figure><img src="education/sk1.jpg" alt="SKKP memory two"><figcaption>MEMORY 02</figcaption></figure></div></div></div></section>
+
+<section class="era" tabindex="0" role="button" aria-label="SMK Saujana Impian, click to flip memories" aria-pressed="false"><div class="era-core"><div class="face front"><div class="number">03</div><div class="era-label"><div class="eyebrow">Era Three · The Discovery</div><h2>SMK Saujana Impian</h2><p>SECONDARY SCHOOL · SEMSI</p></div><img class="front-logo" src="education/smksi.jpg" alt="SMK Saujana Impian logo"><div class="prompt">Click to discover ↗</div></div><div class="face back"><div class="story"><div class="eyebrow">03 / Finding my voice</div><h2>Growing & Discovering</h2><p>My secondary school journey took place at SMK Saujana Impian (SEMSI), where I studied Accounting and Economics and achieved 6As out of 9 subjects in SPM.</p><p>I was a Cooperative Prefect and served as secretary of the school cooperative. I was also treasurer for my class and sports house. As a member of Girl Guides (Pandu Puteri), I gained valuable experience in teamwork, responsibility and commitment. Although I did not receive the Royal Award, the journey itself taught me so much.</p><div class="facts"><span>SPM · 6As / 9 Subjects</span><span>Accounting & Economics</span><span>Cooperative Secretary</span><span>Class & Sports House Treasurer</span><span>Girl Guides</span></div></div><div class="photos"><figure><img src="education/nab.jpg" alt="SEMSI memory one"><figcaption>MEMORY 01</figcaption></figure><figure><img src="education/smk4.jpg" alt="SEMSI memory two"><figcaption>MEMORY 02</figcaption></figure></div></div></div></section>
+
+<section class="era" tabindex="0" role="button" aria-label="UiTM Kedah, click to flip memories" aria-pressed="false"><div class="era-core"><div class="face front"><div class="number">04</div><div class="era-label"><div class="eyebrow">Era Four · The Becoming</div><h2>UiTM Kedah</h2><p>UNIVERSITY · MY CURRENT CHAPTER</p></div><img class="front-logo" src="education/uitm.jpg" alt="UiTM logo"><div class="prompt">Click to discover ↗</div></div><div class="face back"><div class="story"><div class="eyebrow">04 / Still becoming</div><h2>My Current Chapter</h2><p>I am currently a second-year Diploma in Library Informatics student at Universiti Teknologi MARA (UiTM), Sungai Petani campus. This chapter represents an important step towards my future career and personal growth.</p><p>I also recently completed the Malaysian University English Test (MUET) at SMK Putrajaya Presint 6 and achieved Band 4.</p><div class="facts"><span>Diploma in Library Informatics</span><span>Second-Year Student</span><span>MUET · Band 4</span></div></div><div class="photos"><figure><img src="education/uitm1.jpeg" alt="UiTM memory one"><figcaption>MEMORY 01</figcaption></figure><figure><img src="education/uitm2.jpeg" alt="UiTM memory two"><figcaption>MEMORY 02</figcaption></figure></div></div></div></section>
+</main>
+<section class="video-memories">
+<div class="small-label">✦ MOMENTS WORTH REMEMBERING ✦</div>
+<h2>Memories in Motion</h2>
+<p>A little glimpse into the moments that made my educational journey special.</p>
+<div class="video-grid">
+<figure><video controls playsinline preload="metadata"><source src="education/1.mp4" type="video/mp4">Your browser does not support video playback.</video><figcaption>MEMORY 01</figcaption></figure>
+<figure><video controls playsinline preload="metadata"><source src="education/2.mp4" type="video/mp4">Your browser does not support video playback.</video><figcaption>MEMORY 02</figcaption></figure>
+</div></section><section class="closing"><div class="line"></div><div class="small-label">✦ THE STORY CONTINUES ✦</div><h2>The Next Chapter Awaits...</h2><p>Every experience has brought me here, and there is still so much more to learn, discover and become.</p></section></div><footer>&copy; 2026 Personal Website ♡</footer><script>
+
+const eras=[...document.querySelectorAll('.era')];function toggleEra(era){const open=!era.classList.contains('flipped');eras.forEach(e=>{e.classList.remove('flipped');e.setAttribute('aria-pressed','false')});if(open){era.classList.add('flipped');era.setAttribute('aria-pressed','true')}}eras.forEach(era=>{era.addEventListener('click',()=>toggleEra(era));era.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleEra(era)}})});
+</script>
+
+
+<!-- FLOWER BACK TO TOP BUTTON -->
+<button id="backToTop" title="Back to Top" aria-label="Back to Top">
+    <img src="image/flower_button_transparent.png" alt="Back to Top">
+</button>
+
+<script>
+(function () {
+    const button = document.getElementById("backToTop");
+
+    function updateButton() {
+        button.classList.toggle("show", window.scrollY > 200);
+    }
+
+    window.addEventListener("scroll", updateButton);
+    updateButton();
+
+    button.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+})();
+</script>
+
+<script src="audio/music.js"></script>
+
+</body>
+</html>

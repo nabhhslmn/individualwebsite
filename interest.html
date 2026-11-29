@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Interest | Personal Website</title><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet"><style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #F9DBBD;
+    color: #450920;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* SAME NAVIGATION AS HOMEPAGE */
+nav {
+    background-color: #450920;
+    padding: 28px 15px;
+    text-align: center;
+    border-bottom: 4px solid #DA627D;
+}
+
+nav a {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #F9DBBD;
+    text-decoration: none;
+    margin: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA5AB;
+    text-shadow: 0 0 12px rgba(255,165,171,0.6);
+    transform: translateY(-3px);
+}
+
+
+.page-background {
+    background-image: url('background/background12.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-bottom: 75px;
+}
+.page-header{text-align:center;padding:85px 20px 55px;}
+.small-label{font-size:12px;letter-spacing:5px;font-weight:700;color:#A53860;text-transform:uppercase;}
+.page-header h1{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,76px);color:#450920;margin:15px 0;line-height:1.1;}
+.page-header p{font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:#A53860;}
+.container{width:min(1100px,92%);margin:auto;}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;background:#FFF0E3;border:14px solid #80563F;border-bottom:25px solid #80563F;padding:25px 20px 0;box-shadow:0 15px 25px #45092026;border-radius:8px;margin-bottom:25px;}
+.shelf a{text-align:center;text-decoration:none;color:#450920;display:flex;flex-direction:column;justify-content:end;align-items:center;transition:transform .3s;}
+.shelf a:hover,.shelf a:focus-visible{transform:translateY(-9px);}
+.shelf svg{width:100%;max-width:180px;height:150px;overflow:visible;}
+.shelf span{font-family:'Cinzel',serif;font-size:12px;font-weight:800;letter-spacing:1.2px;padding:12px 0;}
+.hint{text-align:center;font-family:'Playfair Display',serif;font-style:italic;color:#A53860;margin-bottom:70px;}
+.story{background:#FFF0E3;padding:48px;margin-bottom:55px;border-radius:8px;box-shadow:8px 8px 0 #A5386026;scroll-margin-top:25px;}
+.chapter{font-family:'Cinzel',serif;color:#A53860;font-size:12px;letter-spacing:3px;font-weight:700;}
+.story h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,46px);margin:12px 0 22px;color:#450920;}
+.story h3{font-family:'Playfair Display',serif;font-size:20px;margin:25px 0 15px;}
+.story p{font-size:16px;line-height:2;margin:0 0 17px;}
+.split{display:grid;grid-template-columns: 1fr 1.5fr;gap:32px;align-items:center;}
+.photo{position:relative;display:grid;place-items:center;background:#EAD5C2;border:6px solid #F9DBBD;border-radius:8px;min-height:240px;overflow:hidden;text-align:center;}
+.photo span{padding:15px;color:#80563F;font-size:13px;}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.books,.craft-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.books .photo{aspect-ratio:2/3;min-height:0;}
+.books p{text-align:left;font-size:13px;margin-top:10px;line-height:1.5;}
+.books .book-title{display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Playfair Display',serif;font-size:18px;font-weight:600;line-height:1.4;min-height:52px;margin-bottom:12px;word-spacing:normal;letter-spacing:normal;}
+.craft-gallery{grid-template-columns:repeat(3,1fr);}
+.craft-gallery .photo{aspect-ratio:1;min-height:0;}
+#crafting{background:#DCE5D1;} #shopping{background:#F7D5CF;}
+#shopping .photo{aspect-ratio:2/1;min-height:0;}
+#shopping .photo img{object-fit:contain;}
+.race-photo{aspect-ratio:16/7;min-height:0;margin-bottom:25px;}
+.driver{display:grid;grid-template-columns:1fr 1.5fr;gap:28px;align-items:center;background:#450920;color:#F9DBBD;padding:28px;border-radius:10px;}
+.driver h3{color:#F9DBBD;font-size:34px;margin:0 0 15px;}.driver .chapter{color:#FFA5AB;}.driver .number{font-family:'Cinzel',serif;font-size:46px;color:#FFA5AB;}
+.closing{text-align:center;color:#A53860;font-family:'Playfair Display',serif;font-style:italic;font-size:23px;padding:20px 15px;}
+footer{background-color:#450920;padding:27px;text-align:center;color:#F9DBBD;font-size:13px;letter-spacing:1px;}
+#backToTop{position:fixed;bottom:65px;right:45px;width:90px;height:90px;border:0;background:none;cursor:pointer;opacity:0;visibility:hidden;transition:.3s;z-index:10;padding:0;}#backToTop.show{opacity:1;visibility:visible;}#backToTop img,#backToTop svg{width:100%;height:100%;object-fit:contain;}#backToTop img{position:absolute;inset:0;}
+@media(max-width:700px){nav{padding:15px 8px;}nav a{font-size:11px;margin:7px;}.page-header{padding:60px 15px 45px;}.shelf{grid-template-columns:repeat(2,1fr);padding:12px;}.story{padding:32px 22px;}.split,.driver{grid-template-columns:1fr;}.books{grid-template-columns:repeat(2,1fr);}.craft-gallery{grid-template-columns:1fr;}.race-photo{min-height:140px;}#backToTop{width:65px;height:65px;right:15px;bottom:20px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
+</style></head><body><nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Family</a>
+    <a href="pet.html">My Pet</a>
+    <a href="series.html">Series/Movies</a>
+    <a href="interest.html">Interest</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Me</a>
+</nav><div class="page-background"><header class="page-header"><div class="small-label">✦ A COLLECTION OF LITTLE JOYS ✦</div><h1>THE SHELF OF MY INTERESTS</h1><p>Every object holds a story.</p></header><main class="container"><div class="shelf"><a href="#reading"><svg viewBox="0 0 150 140" aria-hidden="true"><rect x="15" y="30" width="25" height="105" rx="3" fill="#A53860"/><rect x="43" y="12" width="28" height="123" rx="3" fill="#849775"/><rect x="74" y="42" width="23" height="93" rx="3" fill="#DA627D"/><rect x="100" y="25" width="30" height="110" rx="3" fill="#450920"/><path d="M20 45h15 M48 30h18 M79 55h13 M105 42h20 M20 120h15 M48 120h18 M79 120h13 M105 120h20" stroke="#F9DBBD" stroke-width="3"/></svg><span>Reading</span></a><a href="#crafting"><svg viewBox="0 0 150 140" aria-hidden="true"><circle cx="117.0" cy="85.0" r="8" fill="#DA627D" stroke="#B78C6E"/><circle cx="114.9" cy="98.0" r="8" fill="#849775" stroke="#B78C6E"/><circle cx="109.0" cy="109.7" r="8" fill="#F9DBBD" stroke="#B78C6E"/><circle cx="99.7" cy="119.0" r="8" fill="#A53860" stroke="#B78C6E"/><circle cx="88.0" cy="124.9" r="8" fill="#DA627D" stroke="#B78C6E"/><circle cx="75.0" cy="127.0" r="8" fill="#849775" stroke="#B78C6E"/><circle cx="62.0" cy="124.9" r="8" fill="#F9DBBD" stroke="#B78C6E"/><circle cx="50.3" cy="119.0" r="8" fill="#A53860" stroke="#B78C6E"/><circle cx="41.0" cy="109.7" r="8" fill="#DA627D" stroke="#B78C6E"/><circle cx="35.1" cy="98.0" r="8" fill="#849775" stroke="#B78C6E"/><circle cx="33.0" cy="85.0" r="8" fill="#F9DBBD" stroke="#B78C6E"/><circle cx="35.1" cy="72.0" r="8" fill="#A53860" stroke="#B78C6E"/><circle cx="41.0" cy="60.3" r="8" fill="#DA627D" stroke="#B78C6E"/><circle cx="50.3" cy="51.0" r="8" fill="#849775" stroke="#B78C6E"/><circle cx="62.0" cy="45.1" r="8" fill="#F9DBBD" stroke="#B78C6E"/><circle cx="75.0" cy="43.0" r="8" fill="#A53860" stroke="#B78C6E"/><circle cx="88.0" cy="45.1" r="8" fill="#DA627D" stroke="#B78C6E"/><circle cx="99.7" cy="51.0" r="8" fill="#849775" stroke="#B78C6E"/><circle cx="109.0" cy="60.3" r="8" fill="#F9DBBD" stroke="#B78C6E"/><circle cx="114.9" cy="72.0" r="8" fill="#A53860" stroke="#B78C6E"/></svg><span>Crafting</span></a><a href="#shopping"><svg viewBox="0 0 150 140" aria-hidden="true"><path d="M28 48H122L135 135H15Z" fill="#A53860"/><path d="M48 52V36Q75 0 102 36V52" fill="none" stroke="#80563F" stroke-width="6"/><path d="M75 78c-20-22-39 5 0 29 39-24 20-51 0-29" fill="#F9DBBD"/></svg><span>Shopping</span></a><a href="#f1"><svg viewBox="0 0 150 140" aria-hidden="true"><path d="M8 110L42 103 57 79H90L108 103 140 110V125H8Z" fill="#849775"/><path d="M50 103L64 85H83L96 103Z" fill="#450920"/><circle cx="35" cy="125" r="13" fill="#49362E"/><circle cx="115" cy="125" r="13" fill="#49362E"/><path d="M4 102H25V109H4M123 91H145V99H123" fill="#450920"/></svg><span>Formula 1</span></a></div><p class="hint">Click an object to discover its story ↓</p>
+<section class="story" id="reading"><div class="chapter">CHAPTER 01 — READING &amp; COLLECTING</div><h2>Between the Pages</h2><div class="split"><div class="photo "><span>My book collection</span><img src="interest/collection.jpeg" alt="My book collection" onerror="this.hidden=true"></div><div><p>Over the past few years, I have developed a love for collecting and reading novels in both English and Malay. My collection includes novels and comics, and I enjoy spending my free time exploring the stories within their pages.</p><p>Reading is one of the ways I make my days more enjoyable and meaningful. Sometimes, I return to books that I have already read simply because I enjoy experiencing their stories again. Collecting books has become a special part of this interest, as each book represents another story that I can revisit whenever I want.</p></div></div><h3>My Favourite Novels</h3><div class="books"><div><div class="photo "><span>Novel 1</span><img src="interest/bookshop.jpg" alt="Novel 1" onerror="this.hidden=true"></div><p><span class="book-title">More Days at Morisaki Bookshop</span>
+This novel is a heartwarming story about healing, self-discovery and finding comfort in books. I love how the story highlights the beauty of ordinary life through a small second-hand bookshop in Tokyo. Although the storyline is simple and slow-paced, it carries meaningful messages about starting over and appreciating the little things in life. It is a comforting read that reminds me that sometimes, all we need is a little time and space to find ourselves again.</p></div><div><div class="photo "><span>Novel 2</span><img src="interest/benci.jpg" alt="Novel 2" onerror="this.hidden=true"></div><p><span class="book-title">Sampai Masa Benci Menjadi Rindu</span>This novel explores emotional pain, family relationships, forgiveness and learning to let go of the past. I particularly like how the author portrays Adelia and K.E as characters who struggle with their own painful memories. What makes this novel meaningful is that it goes beyond romance and focuses on emotional healing. It reminds me that accepting the past is not always easy, but it is an important part of moving forward.</p></div><div><div class="photo "><span>Novel 3</span><img src="interest/before.jpg" alt="Novel 3" onerror="this.hidden=true"></div><p><span class="book-title">Before Coffee Gets Cold</span>This novel presents a unique concept of time travel through a small café in Tokyo. What I love most about this book is how it explores love, regret, loss and the importance of human relationships. Each character has a different reason for wanting to revisit the past, making their stories emotional and meaningful. The novel teaches us that although we cannot change the past, we can change how we understand it and appreciate the present.</p></div><div><div class="photo "><span>Novel 4</span><img src="interest/tales.jpg" alt="Novel 4" onerror="this.hidden=true"></div><p><span class="book-title">Tales From The Cafe</span>As the sequel to Before the Coffee Gets Cold, this novel continues to explore the emotional journeys of people visiting a mysterious café. I enjoy how each story delivers a different message about love, grief, acceptance and the value of time. The author's simple yet touching writing style makes the stories easy to follow and emotionally engaging. This book reminds me to appreciate the people around me before the opportunity to express my feelings is gone.</p></div></div></section>
+<section class="story" id="crafting"><div class="chapter">CHAPTER 02 — BEADED CRAFTS</div><h2>Made with Love</h2><p>Besides reading, I enjoy making beaded bracelets, phone strap charms and keychains. At first, I considered selling my handmade items, but after making them, I realised that I preferred keeping them for myself.</p><p>I enjoy creating things in my free time without any pressure. Taking orders from customers would not suit me as much as simply enjoying the process at my own pace.</p><h3>My Handmade Collection</h3><div class="craft-gallery"><div class="photo "><span>My bracelets</span><img src="interest/craft1.jpeg" alt="My bracelets" onerror="this.hidden=true"></div><div class="photo "><span>My phone charms</span><img src="interest/craft2.jpeg" alt="My phone charms" onerror="this.hidden=true"></div><div class="photo "><span>My keychains</span><img src="interest/craft3.jpeg" alt="My keychains" onerror="this.hidden=true"></div></div></section>
+<section class="story" id="shopping"><div class="chapter">CHAPTER 03 — SHOPPING</div><h2>The Art of Finding a Good Deal</h2><div class="split"><div class="photo "><span>My shopping interest</span><img src="interest/shopping.png" alt="My shopping interest" onerror="this.hidden=true"></div><div><p>I am not sure if shopping counts as a hobby, but I genuinely enjoy browsing products and comparing prices. Whenever I want to purchase something, I usually visit different official websites and shopping applications before making a decision.</p><p>I find the process of comparing prices and searching for a good deal enjoyable, especially when I have free time.</p></div></div></section>
+<section class="story" id="f1"><div class="chapter">CHAPTER 04 — FORMULA 1</div><h2>Beyond the Finish Line</h2><div class="photo race-photo"><span>Formula 1</span><img src="interest/amg.jpg" alt="Formula 1" onerror="this.hidden=true"></div><p>Formula 1 is another interest of mine. It offers a different kind of excitement compared with my other hobbies, bringing together competition, speed, strategy and teamwork.</p><p>My favourite Formula 1 driver is George Russell. Following Formula 1 is another way for me to enjoy my free time and explore an interest beyond reading and crafting.</p><!-- Add your personal F1 journey here when ready. --><h3>My Favourite Driver</h3><div class="driver"><div class="photo "><span>George Russell</span><img src="interest/gwr63.jpg" alt="George Russell" onerror="this.hidden=true"></div><div><div class="chapter">MY FAVOURITE DRIVER</div><div class="number">63</div><h3>George Russell</h3><p>My favourite driver in Formula 1.</p><!-- Add your personal reasons for supporting him here. --></div></div></section><div class="closing">✦ Not every hobby needs to become an achievement. ✦</div></main></div><footer>
+    &copy; 2026 Personal Website ♡
+</footer><button id="backToTop" aria-label="Back to Top" title="Back to Top"><svg viewBox="0 0 70 70" aria-hidden="true"><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(0 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(60 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(120 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(180 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(240 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(300 35 35)"/><circle cx="35" cy="35" r="12" fill="#F9DBBD"/><path d="M35 43V27M28 34L35 27L42 34" stroke="#450920" stroke-width="2.5" fill="none"/></svg><img src="image/flower_button_transparent.png" alt="" onerror="this.hidden=true"></button><script>const topButton=document.getElementById("backToTop");function updateButton(){topButton.classList.toggle("show",window.scrollY>200);}window.addEventListener("scroll",updateButton,{passive:true});updateButton();topButton.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));</script>
+<script src="audio/music.js"></script>
+</body></html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Series / Movies | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {margin:0;background-color:#F9DBBD;color:#450920;font-family:'DM Sans',sans-serif}
+/* SAME NAVIGATION AS HOMEPAGE */
+nav {
+    background-color: #450920;
+    padding: 28px 15px;
+    text-align: center;
+    border-bottom: 4px solid #DA627D;
+}
+
+nav a {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #F9DBBD;
+    text-decoration: none;
+    margin: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA5AB;
+    text-shadow: 0 0 12px rgba(255,165,171,0.6);
+    transform: translateY(-3px);
+}
+
+/* MAIN BACKGROUND */
+.page-background {
+    background-image:
+        linear-gradient(
+            rgba(69, 9, 32, 0.70),
+            rgba(128, 15, 47, 0.65)
+        ),
+        url("background/background3.jpg");
+
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeatt: repeat-y;
+    background-attachment: scroll;
+}
+
+/* PAGE TITLE */
+.page-header {
+    text-align: center;
+    padding: 85px 20px 55px;
+}
+
+.small-label {
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    color: #FFA5AB;
+    text-transform: uppercase;
+}
+
+.page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 76px);
+    color: #F9DBBD;
+    margin: 15px 0;
+    line-height: 1.1;
+}
+
+.page-header p {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #FFA5AB;
+}
+
+/* CONTENT WRAPPER */
+.container {
+    width: min(1100px, 92%);
+    margin: auto;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: #450920;
+    padding: 27px;
+    text-align: center;
+    color: #F9DBBD;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+/* UNIQUE SERIES / MOVIES LAYOUT */
+.intro {max-width:760px;margin:0 auto 54px;padding:28px 34px;background:#FFF0E3;border-left:5px solid #DA627D;box-shadow:8px 8px 0 rgba(218,98,125,.35);text-align:center}
+.intro h2,.collection h2 {font-family:'Playfair Display',serif;color:#450920}
+.intro p {line-height:1.8;margin-bottom:0}
+.collection {margin-bottom:68px;padding:34px 32px 42px;background:#FFF0E3;border-radius:8px;box-shadow:10px 10px 0 rgba(218,98,125,.35)}
+.collection-heading {text-align:center;margin-bottom:35px}
+.collection-heading .chapter {font-family:'Cinzel',serif;color:#A53860;font-size:12px;letter-spacing:3px;font-weight:700}
+.collection h2 {font-size:clamp(28px,4vw,42px);margin:12px 0}
+.movie-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px;max-width:870px;margin:0 auto}
+.movie-card {width:100%;max-width:215px;margin:0 auto;text-align:center;padding:15px 12px 18px;background:#F9DBBD;border:1px solid #DA627D;border-radius:12px;box-shadow:4px 5px 0 rgba(165,56,96,.18)}
+.movie-card img {display:block;width:120px;height:180px;object-fit:cover;margin:0 auto 15px;border-radius:7px;background:#E8B8B3;color:#450920;font-size:12px}
+.movie-card h3 {font-family:'Playfair Display',serif;font-size:17px;line-height:1.35;min-height:46px;margin:0 0 10px}
+.rating {font-size:12px;font-weight:700;color:#A53860;margin:0 0 12px}
+.rating span {font-size:18px;letter-spacing:1px;white-space:nowrap}
+.review {font-size:12px;line-height:1.65;margin:0;text-align:left}
+.closing {text-align:center;color:#FFA5AB;font-family:'Playfair Display',serif;font-style:italic;font-size:22px;padding:5px 15px}
+@media(max-width:700px) {nav {padding:15px 8px}nav a {font-size:11px;margin:7px}.page-background {background-attachment:scroll}.page-header {padding:60px 15px 45px}.collection {padding:26px 12px}.movie-grid {gap:20px 8px}.movie-card {padding:10px 6px}.movie-card img {width:min(100%,120px);height:auto;aspect-ratio:2/3}.movie-card h3 {font-size:13px;min-height:55px}.rating,.review {font-size:11px}.rating span {font-size:14px}.intro {padding:24px 18px}}
+@media(max-width:420px) {.movie-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* FLOATING FLOWER BACK TO TOP */
+#backToTop {
+    position: fixed;
+    right: 35px;
+    bottom: 55px;
+    width: 90px;
+    height: 90px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px);
+    transition: opacity .3s ease, visibility .3s ease, transform .3s ease;
+}
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+#backToTop:hover { transform: translateY(-7px) scale(1.06); }
+#backToTop:focus-visible { outline: 3px solid #FFA5AB; outline-offset: 4px; }
+#backToTop img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 600px) {
+    #backToTop { width: 72px; height: 72px; right: 18px; bottom: 28px; }
+}
+
+nav {
+    padding: 28px 15px;
+    border-bottom-width: 4px;
+}
+
+nav a {
+    font-size: 13px;
+    margin: 8px 12px;
+    letter-spacing: 1.2px;
+}
+.trailer-link{display:block;position:relative;width:min(100%,120px);margin:0 auto 15px;border-radius:7px;overflow:hidden;aspect-ratio:2/3}.movie-card .trailer-link img{width:100%;height:100%;margin:0}.trailer-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#450920bb;color:#F9DBBD;font-size:32px;opacity:0;transition:opacity .25s}.trailer-overlay small{font-size:10px;font-weight:700;letter-spacing:1px}.trailer-link:hover .trailer-overlay,.trailer-link:focus-visible .trailer-overlay{opacity:1}.trailer-link:focus-visible{outline:3px solid #A53860;outline-offset:3px}@media(hover:none){.trailer-overlay{inset:auto 0 0;opacity:1;font-size:15px;padding:5px;gap:2px}.trailer-overlay small{font-size:8px}}
+</style>
+</head>
+<body>
+<!-- NAVIGATION -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Family</a>
+    <a href="pet.html">My Pet</a>
+    <a href="series.html">Series/Movies</a>
+    <a href="interest.html">Interest</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Me</a>
+</nav>
+
+
+<div class="page-background">
+<header class="page-header"><div class="small-label">✦ STORIES THAT STAY WITH ME ✦</div><h1>SERIES / MOVIES</h1><p>My little cinematic universe</p></header>
+<main class="container">
+<section class="intro"><h2>A World Beyond Reality</h2><p>Movies and series are my little escape into different worlds. From feel-good classics to comforting dramas, these are the stories I enjoy returning to.</p></section>
+<section class="collection"><div class="collection-heading"><div class="chapter">CHAPTER 01 — THE BIG SCREEN</div><h2>My Favourite Movies</h2></div><div class="movie-grid">
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=CzcGwB7qat8" target="_blank" rel="noopener" aria-label="Watch trailer: The Princess Diaries"><img src="movie/princess.jpg" alt="Poster of The Princess Diaries" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>The Princess Diaries</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> A heartwarming story about finding confidence and embracing who you are.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=2ZMGk_Ml1fc" target="_blank" rel="noopener" aria-label="Watch trailer: How to Lose a Guy in 10 Days"><img src="movie/how.jpg" alt="Poster of How to Lose a Guy in 10 Days" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>How to Lose a Guy in 10 Days</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> I enjoy its playful romance, humour and unforgettable chemistry.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=NdYXF6JESPc" target="_blank" rel="noopener" aria-label="Watch trailer: Wild Child"><img src="movie/wild.jpg" alt="Poster of Wild Child" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Wild Child</h3><p class="rating">My rating: <span>★★★★☆</span></p><p class="review"><strong>Why I love it:</strong> I love the friendship, character growth and fun boarding-school atmosphere.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=PMAhVpgzmRU" target="_blank" rel="noopener" aria-label="Watch trailer: The Parent Trap"><img src="movie/parent.jpg" alt="Poster of The Parent Trap" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>The Parent Trap</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> The twins’ clever plan and the family moments make this such a comforting film.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=5h9VDUNtoto" target="_blank" rel="noopener" aria-label="Watch trailer: Home Alone 2: Lost in New York"><img src="movie/home.jpg" alt="Poster of Home Alone 2: Lost in New York" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Home Alone 2: Lost in New York</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> The New York setting, funny adventures and holiday feeling make it memorable.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=ftSY4DW5tEk" target="_blank" rel="noopener" aria-label="Watch trailer: Uptown Girls"><img src="movie/uptown.jpg" alt="Poster of Uptown Girls" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Uptown Girls</h3><p class="rating">My rating: <span>★★★★☆</span></p><p class="review"><strong>Why I love it:</strong> I love its emotional friendship and the lessons about growing up.</p></article>
+</div></section>
+<section class="collection"><div class="collection-heading"><div class="chapter">CHAPTER 02 — ONE MORE EPISODE</div><h2>My Favourite Series</h2></div><div class="movie-grid">
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=z66fazyp3-M" target="_blank" rel="noopener" aria-label="Watch trailer: Hometown Cha-Cha-Cha"><img src="movie/hometown.jpg" alt="Poster of Hometown Cha-Cha-Cha" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Hometown Cha-Cha-Cha</h3><p class="rating">My rating: <span>★★★★☆</span></p><p class="review"><strong>Why I love it:</strong> The seaside setting, warm community and comforting romance make it special.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=rEBdY6OHJVI" target="_blank" rel="noopener" aria-label="Watch trailer: Lovely Runner"><img src="movie/lovelyrunner.jpg" alt="Poster of Lovely Runner" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Lovely Runner</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> I love the emotional story, time-travel twists and the main characters’ connection.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=a_1Tf3Rhf6E" target="_blank" rel="noopener" aria-label="Watch trailer: Extraordinary You"><img src="movie/extraordinary.jpg" alt="Poster of Extraordinary You" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Extraordinary You</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> Its unusual story world and the characters’ determination keep me interested.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=VBK6ciLtd1I" target="_blank" rel="noopener" aria-label="Watch trailer: Gilmore Girls"><img src="movie/gilmore.jpg" alt="Poster of Gilmore Girls" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Gilmore Girls</h3><p class="rating">My rating: <span>★★★★☆</span></p><p class="review"><strong>Why I love it:</strong> The cosy small-town atmosphere and family conversations are my favourite parts.</p></article>
+<article class="movie-card"><a class="trailer-link" href="trailer.html?v=FStMMcj-RiA" target="_blank" rel="noopener" aria-label="Watch trailer: Young Sheldon"><img src="movie/youngsheldon.jpg" alt="Poster of Young Sheldon" loading="lazy"><span class="trailer-overlay">▶<small>WATCH TRAILER</small></span></a><h3>Young Sheldon</h3><p class="rating">My rating: <span>★★★★★</span></p><p class="review"><strong>Why I love it:</strong> I enjoy its humour and the touching moments between Sheldon and his family.</p></article>
+</div></section>
+<div class="closing">✦ Some stories are worth watching again. ✦</div>
+</main></div>
+<footer>&copy; 2026 Personal Website ♡</footer>
+
+
+<button id="backToTop" title="Back to Top" aria-label="Back to Top">
+    <img src="image/flower_button_transparent.png" alt="Back to Top">
+</button>
+
+
+<script>
+(function () {
+    const button = document.getElementById('backToTop');
+    function updateButton() {
+        button.classList.toggle('show', window.scrollY > 200);
+    }
+    window.addEventListener('scroll', updateButton, { passive: true });
+    button.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    updateButton();
+})();
+</script>
+
+<script src="audio/music.js"></script>
+</body>
+</html>

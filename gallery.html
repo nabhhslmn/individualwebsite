@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gallery | Personal Website</title><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet"><style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #F9DBBD;
+    color: #450920;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* SAME NAVIGATION AS HOMEPAGE */
+nav {
+    background-color: #450920;
+    padding: 28px 15px;
+    text-align: center;
+    border-bottom: 4px solid #DA627D;
+}
+
+nav a {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #F9DBBD;
+    text-decoration: none;
+    margin: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA5AB;
+    text-shadow: 0 0 12px rgba(255,165,171,0.6);
+    transform: translateY(-3px);
+}
+
+
+.page-background {
+    background-image: url('background/background13.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-bottom: 75px;
+}
+.page-header{text-align:center;padding:85px 20px 55px;}
+.small-label{font-size:12px;letter-spacing:5px;font-weight:700;color:#A53860;text-transform:uppercase;}
+.page-header h1{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,76px);color:#450920;margin:15px 0;line-height:1.1;}
+.page-header p{font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:#A53860;}
+.container{width:min(1100px,92%);margin:auto;}
+.story{background:#FFF0E3;padding:48px;margin-bottom:55px;border-radius:8px;box-shadow:8px 8px 0 #A5386026;scroll-margin-top:25px;}
+.chapter{font-family:'Cinzel',serif;color:#A53860;font-size:12px;letter-spacing:3px;font-weight:700;}
+.story h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,46px);margin:12px 0 22px;color:#450920;}
+.story p{font-size:16px;line-height:2;margin:0 0 17px;}
+footer{background-color:#450920;padding:27px;text-align:center;color:#F9DBBD;font-size:13px;letter-spacing:1px;}
+#backToTop{position:fixed;bottom:65px;right:45px;width:90px;height:90px;border:0;background:none;cursor:pointer;opacity:0;visibility:hidden;transition:.3s;z-index:10;padding:0;}#backToTop.show{opacity:1;visibility:visible;}#backToTop img,#backToTop svg{width:100%;height:100%;object-fit:contain;}#backToTop img{position:absolute;inset:0;}
+
+.gallery-grid{columns:5;column-gap:12px;}
+.gallery-item{display:block;position:relative;width:100%;break-inside:avoid;margin:0 0 12px;padding:0;border:0;border-radius:5px;overflow:hidden;background:#EAD5C2;color:#80563F;cursor:pointer;aspect-ratio:var(--ratio);font:inherit;}
+.gallery-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s;}
+.gallery-item:hover img{transform:scale(1.05);}
+.gallery-item:focus-visible{outline:3px solid #A53860;outline-offset:2px;}
+.placeholder{position:absolute;inset:0;display:grid;place-items:center;font-size:13px;}
+.gallery-caption{text-align:center;color:#A53860;font-family:'Playfair Display',serif;font-style:italic;margin-top:15px!important;}
+.video-section{background:#DCE5D1;}
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.video-card{background:#450920;border-radius:8px;padding:8px;color:#F9DBBD;text-align:center;}
+.video-card video,.video-card iframe{display:block;width:100%;aspect-ratio:16/9;background:#28131c;border-radius:4px;object-fit:contain;}
+.video-card p{font-size:13px;margin:8px 0 0;}
+.note{text-align:center;border:1px solid #A53860;}
+.note p{max-width:750px;margin:0 auto 17px;}
+.note .signature{font-family:'Playfair Display',serif;font-style:italic;color:#A53860;}
+dialog{border:0;border-radius:8px;background:#450920;color:#F9DBBD;padding:16px;width:min(95vw,1000px);max-height:95vh;text-align:center;}
+dialog::backdrop{background:rgba(25,8,15,.88);}
+dialog img{display:block;max-width:100%;max-height:72vh;margin:auto;object-fit:contain;}
+.light-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0;}
+.light-controls button{background:#F9DBBD;color:#450920;border:0;border-radius:5px;padding:10px 15px;cursor:pointer;font:inherit;}
+@media(max-width:900px){.gallery-grid{columns:4;}}
+@media(max-width:700px){nav{padding:15px 8px;}nav a{font-size:11px;margin:7px;}.page-header{padding:60px 15px 45px;}.story{padding:32px 22px;}.gallery-grid{columns:2;column-gap:8px;}.gallery-item{margin-bottom:8px;}.video-grid{grid-template-columns:repeat(2,minmax(0,1fr));}#backToTop{width:65px;height:65px;right:15px;bottom:20px;}}
+@media(max-width:400px){.video-grid{grid-template-columns:1fr;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
+</style></head><body><nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Family</a>
+    <a href="pet.html">My Pet</a>
+    <a href="series.html">Series/Movies</a>
+    <a href="interest.html">Interest</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Me</a>
+</nav><div class="page-background"><header class="page-header"><div class="small-label">✦ MOMENTS WORTH KEEPING ✦</div><h1>MY GALLERY</h1><p>Life through my little lens.</p></header><main class="container">
+<section class="story"><div class="chapter">01 — FROZEN IN TIME</div><h2>Through My Lens</h2><div class="gallery-grid"><button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 1"><span class="placeholder">Photo 01</span><img src="gallery/1.jpg" alt="Memory 1" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 2"><span class="placeholder">Photo 02</span><img src="gallery/2.jpg" alt="Memory 2" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:3/4" type="button" aria-label="View photo 3"><span class="placeholder">Photo 03</span><img src="gallery/3.jpg" alt="Memory 3" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 4"><span class="placeholder">Photo 04</span><img src="gallery/6.jpeg" alt="Memory 4" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 5"><span class="placeholder">Photo 05</span><img src="gallery/5.jpeg" alt="Memory 5" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:3/4" type="button" aria-label="View photo 6"><span class="placeholder">Photo 06</span><img src="gallery/4.jpeg" alt="Memory 6" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 7"><span class="placeholder">Photo 07</span><img src="gallery/7.jpeg" alt="Memory 7" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 8"><span class="placeholder">Photo 08</span><img src="gallery/8.jpeg" alt="Memory 8" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:3/4" type="button" aria-label="View photo 9"><span class="placeholder">Photo 09</span><img src="gallery/9.jpeg" alt="Memory 9" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 10"><span class="placeholder">Photo 10</span><img src="gallery/10.jpeg" alt="Memory 10" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 11"><span class="placeholder">Photo 11</span><img src="gallery/11.jpeg" alt="Memory 11" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:3/4" type="button" aria-label="View photo 12"><span class="placeholder">Photo 12</span><img src="gallery/12.jpeg" alt="Memory 12" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 13"><span class="placeholder">Photo 13</span><img src="gallery/13.jpeg" alt="Memory 13" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 14"><span class="placeholder">Photo 14</span><img src="gallery/14.jpeg" alt="Memory 14" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:3/4" type="button" aria-label="View photo 15"><span class="placeholder">Photo 15</span><img src="gallery/15.jpeg" alt="Memory 15" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 16"><span class="placeholder">Photo 16</span><img src="gallery/16.jpeg" alt="Memory 16" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 17"><span class="placeholder">Photo 17</span><img src="gallery/17.jpeg" alt="Memory 17" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:3/4" type="button" aria-label="View photo 18"><span class="placeholder">Photo 18</span><img src="gallery/18.jpeg" alt="Memory 18" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:4/3" type="button" aria-label="View photo 19"><span class="placeholder">Photo 19</span><img src="gallery/19.jpeg" alt="Memory 19" loading="lazy" onerror="this.hidden=true"></button>
+<button class="gallery-item" style="--ratio:1/1" type="button" aria-label="View photo 20"><span class="placeholder">Photo 20</span><img src="gallery/20.jpeg" alt="Memory 20" loading="lazy" onerror="this.hidden=true"></button></div><p class="gallery-caption">Little moments, beautiful memories.</p></section>
+<section class="story video-section"><div class="chapter">02 — MEMORIES IN MOTION</div><h2>Life in Motion</h2><div class="video-grid"><div class="video-card"><video controls preload="auto" playsinline src="gallery/1.mp4" aria-label="Memory video 1"></video><p>Memory 01</p></div>
+<div class="video-card"><video controls preload="auto" playsinline src="gallery/2.mp4" aria-label="Memory video 2"></video><p>Memory 02</p></div>
+<div class="video-card"><video controls preload="auto" playsinline src="gallery/3.mp4" aria-label="Memory video 3"></video><p>Memory 03</p></div>
+<div class="video-card"><video controls preload="auto" playsinline src="gallery/4.mp4" aria-label="Memory video 4"></video><p>Memory 04</p></div>
+<div class="video-card"><video controls preload="auto" playsinline src="gallery/5.mp4" aria-label="Memory video 5"></video><p>Memory 05</p></div>
+<div class="video-card"><iframe src="https://www.youtube.com/embed/hSWeuGHWX7c?si=uBrIo0A2R7QuktTS" title="Memory video 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p>Memory 06</p></div></div></section>
+<section class="story note"><div class="chapter">03 — A LITTLE NOTE FROM ME</div><h2>More Than Just Memories</h2><p>Some moments may seem ordinary today, but one day, they might become the memories I miss the most. This gallery is my little collection of moments I wish to keep forever. Each photograph and video reminds me of the people, places and little things that make my life meaningful.</p><p class="signature">With love, Nabihah ♡</p></section></main></div>
+<dialog id="lightbox" aria-label="Photo viewer"><div class="light-controls"><button id="prev" type="button" aria-label="Previous photo">❮</button><span id="counter"></span><button id="closePhoto" type="button" aria-label="Close photo">✕</button><button id="next" type="button" aria-label="Next photo">❯</button></div><img id="largePhoto" alt=""><p id="missingPhoto" hidden>Photo not added yet.</p></dialog>
+<script>
+const items=[...document.querySelectorAll('.gallery-item')], viewer=document.getElementById('lightbox'), large=document.getElementById('largePhoto'), missing=document.getElementById('missingPhoto');let current=0;
+function showPhoto(i){current=(i+items.length)%items.length;const img=items[current].querySelector('img');large.hidden=false;missing.hidden=true;large.src=img.src;large.alt=img.alt;document.getElementById('counter').textContent=(current+1)+' / '+items.length;}
+large.onerror=()=>{large.hidden=true;missing.hidden=false;};large.onload=()=>{large.hidden=false;missing.hidden=true;};
+items.forEach((item,i)=>item.addEventListener('click',()=>{showPhoto(i);viewer.showModal();}));
+document.getElementById('prev').onclick=()=>showPhoto(current-1);document.getElementById('next').onclick=()=>showPhoto(current+1);document.getElementById('closePhoto').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')showPhoto(current-1);if(e.key==='ArrowRight')showPhoto(current+1);});
+</script><footer>
+    &copy; 2026 Personal Website ♡
+</footer><button id="backToTop" aria-label="Back to Top" title="Back to Top"><svg viewBox="0 0 70 70" aria-hidden="true"><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(0 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(60 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(120 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(180 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(240 35 35)"/><ellipse cx="35" cy="17" rx="12" ry="17" fill="#DA627D" stroke="#A53860" transform="rotate(300 35 35)"/><circle cx="35" cy="35" r="12" fill="#F9DBBD"/><path d="M35 43V27M28 34L35 27L42 34" stroke="#450920" stroke-width="2.5" fill="none"/></svg><img src="image/flower_button_transparent.png" alt="" onerror="this.hidden=true"></button><script>const topButton=document.getElementById("backToTop");function updateButton(){topButton.classList.toggle("show",window.scrollY>200);}window.addEventListener("scroll",updateButton,{passive:true});updateButton();topButton.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));</script>
+<script src="audio/music.js"></script>
+</body></html>
