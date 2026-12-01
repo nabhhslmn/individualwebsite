@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>/* SAME NAVIGATION AS HOMEPAGE */
+nav {
+    background-color: #450920;
+    padding: 28px 15px;
+    text-align: center;
+    border-bottom: 4px solid #DA627D;
+}
+
+nav a {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #F9DBBD;
+    text-decoration: none;
+    margin: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA5AB;
+    text-shadow: 0 0 12px rgba(255,165,171,0.6);
+    transform: translateY(-3px);
+}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#450920;font-family:'DM Sans',sans-serif;background:#F9DBBD}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #A53860;outline-offset:5px}
+.page{background:#d9adb8 url('background/background15.jpg') center/cover fixed;padding:65px 18px 90px}.hero{text-align:center;margin:0 auto 38px;max-width:900px}.eyebrow,.chapter{font-family:Cinzel,serif;font-weight:800;font-size:11px;letter-spacing:3px;color:#80203F}.hero h1{font:700 clamp(38px,6vw,76px)/1.12 'Playfair Display',serif;margin:16px 0;text-shadow:0 2px #f9dbbd}.hero p,.subtitle{font:italic 600 20px 'Playfair Display',serif}.hero .eyebrow,.hero p{text-shadow:0 1px 3px #fff0e3}.container{max-width:1050px;margin:auto}.paper{position:relative;background:repeating-linear-gradient(0deg,#fff5e8 0 4px,#fff4e6 5px 6px);padding:clamp(24px,5vw,55px);margin:45px 0;border:1px solid #b99170;box-shadow:0 12px 35px #45092035, inset 0 0 0 7px #e9d4bc;scroll-margin-top:24px}.paper h2{font:700 clamp(28px,4vw,45px) 'Playfair Display',serif;margin:12px 0 22px}.paper p{line-height:1.9;font-size:15px}.center{text-align:center}.journal-stage{perspective:1500px;text-align:center;margin:20px auto 55px;max-width:390px}.book{position:relative;width:min(300px,80vw);height:390px;margin:auto;perspective:1200px}.book-pages,.cover{position:absolute;inset:0;border-radius:5px 12px 12px 5px}.book-pages{background:repeating-linear-gradient(0deg,#e7cdb0 0 2px,#fff0dc 3px 5px);transform:translate(9px,7px);box-shadow:10px 14px 28px #45092055;display:grid;place-items:center;padding:35px;font:italic 24px 'Playfair Display',serif}.cover{border:0;background:repeating-linear-gradient(45deg,transparent 0 3px,#ffffff05 4px 5px),linear-gradient(135deg,#994c65,#450920 75%);color:#f9dbbd;transform-origin:left center;transition:transform 1s;backface-visibility:hidden;padding:20px;box-shadow:inset 7px 0 12px #21000e66}.cover-inner{height:100%;border:3px double #d8b78a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:12px}.cover strong{font:italic 36px/1.15 'Playfair Display',serif}.cover small{font:700 10px Cinzel;letter-spacing:2px}.cover em{font:italic 19px 'Playfair Display',serif}.book.open .cover{transform:rotateY(-165deg)}.ribbon{position:absolute;bottom:-30px;right:35px;width:25px;height:45px;background:#89966b;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}.action{background:#450920;color:#f9dbbd;border:1px solid #d8b78a;padding:13px 23px;font:800 12px Cinzel;letter-spacing:1px;margin-top:35px}.action:hover{background:#a53860}.intro-grid{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.3fr);gap:40px;align-items:start}.polaroid{background:#fffdf6;padding:13px 13px 25px;box-shadow:4px 8px 18px #45092030;transform:rotate(-2deg);position:relative;margin:15px 0}.polaroid:before{content:'';position:absolute;top:-10px;left:25%;width:50%;height:24px;background:#d58b9caa;transform:rotate(4deg)}.polaroid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}.polaroid figcaption{font:italic 19px 'Playfair Display',serif;text-align:center;margin-top:15px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.fact{background:#eed9cc;padding:14px;border-left:3px solid #a53860}.fact b{display:block;font:800 10px Cinzel;color:#80203f;letter-spacing:1px;margin-bottom:6px}.thread{position:relative;margin:30px 0}.thread svg{width:100%;height:90px;display:block}.thread path{stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2s ease}.thread.seen path{stroke-dashoffset:0}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tabs button{background:#ead7c5;color:#450920;border:1px solid #b99170;padding:12px 4px;font:800 12px Cinzel}.tabs button[aria-selected=true]{background:#450920;color:#f9dbbd}.chapter-content{background:#f0dfcf;padding:25px;margin-top:18px;border-left:4px solid #a53860;min-height:155px}.chapter-content h3{font:700 25px 'Playfair Display';margin:0 0 12px}.friendship{border-top:1px solid #c4a38c;margin-top:30px;padding-top:20px}.friendship summary{cursor:pointer;font:600 22px 'Playfair Display';color:#80203f}.film{background:#dce3ce}.film-frame{background:#450920;padding:14px;max-width:780px;margin:auto}.film-frame:before,.film-frame:after{content:'';display:block;height:13px;background:repeating-linear-gradient(90deg,#f9dbbd 0 16px,transparent 16px 30px);margin:5px 0 12px}.film-frame:after{margin:12px 0 5px}.film-frame iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#281b21}.envelope{position:relative;display:block;width:min(330px,100%);height:200px;margin:45px auto 10px;background:#ead0b5;border:1px solid #b99170;perspective:900px;box-shadow:0 10px 20px #45092022}.flap{position:absolute;inset:0;background:#fce8d3;clip-path:polygon(0 0,100% 0,50% 65%);transform-origin:top;transition:transform .7s;z-index:3}.pocket{position:absolute;inset:0;background:#f1d5ba;clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);z-index:2}.seal{position:absolute;top:48%;left:50%;transform:translate(-50%,-50%);background:#a53860;border:4px double #e0a0b1;color:#f9dbbd;border-radius:50%;width:53px;height:53px;display:grid;place-items:center;font:italic 25px Georgia;z-index:4;transition:opacity .3s}.note-slip{position:absolute;inset:15px;background:#fffdf4;border:1px solid #d6b8a2;padding:15px;font:italic 23px 'Playfair Display';transition:transform .8s}.envelope.open .flap{transform:rotateX(180deg);z-index:0}.envelope.open .seal{opacity:0}.envelope.open .note-slip{transform:translateY(-65px)}.letter-text{max-width:700px;margin:30px auto 0;text-align:left;background:#fffdf4;border:1px solid #cdb49e;padding:clamp(20px,4vw,40px)}.signature{font:italic 30px 'Playfair Display';color:#a53860;animation:sign 1.5s both}@keyframes sign{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.bookmark{position:fixed;right:0;top:35%;z-index:6;background:#450920;color:#f9dbbd;padding:12px 8px 24px;clip-path:polygon(0 0,100% 0,100% 100%,50% 92%,0 100%);display:grid;gap:12px}.bookmark a{color:#f9dbbd;text-decoration:none;font:800 11px Cinzel;padding:6px}.bookmark a.current{background:#a53860}.closing{text-align:center;font:italic 24px 'Playfair Display';text-shadow:0 1px #fff0e3}footer{background:#450920;color:#f9dbbd;text-align:center;padding:27px;font-size:13px;letter-spacing:1px}[hidden]{display:none!important}@media(max-width:700px){nav{padding:15px 8px}nav a{font-size:11px;margin:7px}.page{background-attachment:scroll;padding:45px 12px 65px}.intro-grid{grid-template-columns:1fr;gap:15px}.polaroid{max-width:270px;margin:15px auto}.book{height:340px}.book.open .cover{transform:rotateY(-95deg)}.bookmark{display:none}.paper{margin:30px 0}.cover strong{font-size:30px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.thread path{stroke-dashoffset:0}}
+/* FLOATING FLOWER BACK TO TOP */
+#backToTop {position:fixed;right:35px;bottom:55px;width:90px;height:90px;padding:0;border:0;background:transparent;cursor:pointer;z-index:9999;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .3s,visibility .3s,transform .3s;}
+#backToTop.show {opacity:1;visibility:visible;transform:translateY(0);}
+#backToTop:hover {transform:translateY(-7px) scale(1.06);}
+#backToTop:focus-visible {outline:3px solid #FFA5AB;outline-offset:4px;}
+#backToTop img {display:block;width:100%;height:100%;object-fit:contain;}
+@media(max-width:600px){#backToTop{width:72px;height:72px;right:18px;bottom:28px;}}
+
+.scrap-photos{margin-top:34px;border-top:1px solid #c4a38c;padding-top:25px}.scrap-photos h3{font:italic 26px 'Playfair Display',serif;margin:10px 0 22px}.scrap-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 14px}.scrap-grid figure{margin:0;min-width:0;background:#fffdf6;padding:8px 8px 14px;position:relative;box-shadow:2px 5px 12px #45092025;transform:rotate(-1deg)}.scrap-grid figure:nth-child(even){transform:rotate(1deg)}.scrap-grid figure:before{content:'';position:absolute;top:-7px;left:30%;width:40%;height:15px;background:#d58b9caa;pointer-events:none;z-index:1}.scrap-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;cursor:zoom-in}.scrap-grid figcaption{text-align:center;font:italic 13px 'Playfair Display',serif;margin-top:8px}.polaroid img{cursor:zoom-in}#scrapViewer{border:2px solid #d8b78a;background:#450920;color:#f9dbbd;padding:12px;max-width:94vw;max-height:94vh}#scrapViewer::backdrop{background:#21000ed9}#scrapViewer img{display:block;max-width:85vw;max-height:78vh;object-fit:contain;margin:auto}#scrapViewer button{display:block;margin:0 0 10px auto;background:#f9dbbd;color:#450920;border:0;padding:8px 14px;cursor:pointer}@media(max-width:700px){.scrap-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}}
+
+#scrapViewer{width:min(900px,94vw);padding:14px;border-radius:10px;overflow:auto}#scrapViewer .viewer-top,#scrapViewer .viewer-controls{display:flex;align-items:center;justify-content:space-between;gap:10px}#scrapViewer .viewer-controls{justify-content:center;margin-top:12px}#scrapViewer button{margin:0;border:1px solid #d8b78a;border-radius:5px;font:600 14px 'DM Sans',sans-serif;min-height:40px}#scrapViewer .viewer-stage{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center;gap:8px;margin-top:12px}#scrapViewer img{width:100%;height:min(65vh,650px);max-width:100%;object-fit:contain}#scrapViewer .viewer-stage button{padding:5px}#scrapViewer .photo-fade{animation:photoFade .45s ease}@keyframes photoFade{from{opacity:.2}to{opacity:1}}@media(max-width:600px){#scrapViewer{padding:8px}#scrapViewer .viewer-stage{grid-template-columns:30px minmax(0,1fr) 30px;gap:4px}}@media(prefers-reduced-motion:reduce){#scrapViewer .photo-fade{animation:none}}
+
+.scrap-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:14px 5px 20px;gap:14px}.scrap-grid figure{flex:0 0 calc((100% - 42px)/4);scroll-snap-align:start}.scrap-auto{display:block;margin:8px auto 0;background:#450920;color:#f9dbbd;border:1px solid #d8b78a;padding:9px 16px;cursor:pointer}@media(max-width:700px){.scrap-grid figure{flex-basis:calc((100% - 14px)/2)}}
+
+.scrap-viewport{overflow:hidden;padding:14px 0 20px;}
+.scrap-grid{display:flex;width:max-content;overflow:visible;scroll-snap-type:none;gap:0;padding:0;animation:scrapMarquee 35s linear infinite;}
+.scrap-grid figure{flex:0 0 auto;width:clamp(145px,20vw,210px);margin:0 14px 0 0;}
+.scrap-grid img,.polaroid img{cursor:default;}
+@keyframes scrapMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.scrap-viewport{overflow-x:auto}.scrap-grid{animation:none}.scrap-grid figure[aria-hidden=true]{display:none}}
+</style></head><body><nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Family</a>
+    <a href="pet.html">My Pet</a>
+    <a href="series.html">Series/Movies</a>
+    <a href="interest.html">Interest</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Me</a>
+</nav><div class="page"><header class="hero"><div class="eyebrow">✦ A PERSONAL JOURNAL · EST. 2006 ✦</div><h1>The Art of Becoming Me</h1><p>Every chapter, a little closer to who I want to be.</p></header><main class="container"><div class="journal-stage"><div class="book" id="book"><div class="book-pages">My story begins here. ♡</div><span class="ribbon"></span><button class="cover" id="cover" aria-label="Open my journal" aria-expanded="false" aria-controls="identity"><span class="cover-inner"><small>✦ THE PRIVATE JOURNAL ✦</small><strong>The Art of<br>Becoming Me</strong><em>nabhh.sulmn</em><small>VOL. 01 — 2026</small></span></button></div><button class="action" id="openBook" aria-expanded="false" aria-controls="identity">OPEN MY JOURNAL ✧</button></div><section class="paper" id="identity" hidden><div class="chapter">01 / THE GIRL BEHIND THE PAGES</div><h2>Hello, I'm Nabihah!</h2><div class="intro-grid"><figure class="polaroid"><img src="image/pic1.jpeg" alt="My personal portrait"><figcaption>This is me ♡</figcaption></figure><div>
+
+            <p>
+                My full name is Nabihah binti Sulaiman.
+                My family, relatives, and friends know me
+                by different nicknames. Some call me Nabihah,
+                my close friends call me Nab, while others
+                call me Bihah. My father has his own special
+                nickname for me, which is Biah.
+            </p>
+
+            <p>
+                I am 20 years old and was born on 17 May 2006,
+                a Wednesday, in Kuala Lumpur. Interestingly,
+                I share the same birthday with my niece,
+                who was born on 17 May 2026.
+            </p>
+
+            <p>
+                I am originally from Selangor and currently
+                live in Kajang. Before moving there in 2009,
+                my family and I lived in Taman Hillview, Ampang.
+            </p>
+
+            <p>
+                I come from a family of five siblings.
+                I am the fourth child and the youngest daughter,
+                with two older brothers, one older sister,
+                and one younger brother.
+            </p>
+
+            <div class="facts"><div class="fact"><b>BIRTHDAY</b>17 May 2006</div><div class="fact"><b>HOMETOWN</b>Kajang, Selangor</div><div class="fact"><b>EDUCATION</b>Library Informatics</div><div class="fact"><b>AMBITION</b>Professional librarian</div></div></div></div><div class="scrap-photos"><div class="chapter">LITTLE PIECES OF ME</div><h3>Pages from My Scrapbook</h3><div class="scrap-viewport"><div class="scrap-grid"><figure><img src="image/pic2.jpeg" alt="Personal photo 2" loading="lazy"><figcaption>Memory 02</figcaption></figure><figure><img src="image/pic3.jpeg" alt="Personal photo 3" loading="lazy"><figcaption>Memory 03</figcaption></figure><figure><img src="image/pic4.jpeg" alt="Personal photo 4" loading="lazy"><figcaption>Memory 04</figcaption></figure><figure><img src="image/pic5.jpg" alt="Personal photo 5" loading="lazy"><figcaption>Memory 05</figcaption></figure><figure><img src="image/pic6.jpg" alt="Personal photo 6" loading="lazy"><figcaption>Memory 06</figcaption></figure><figure><img src="image/pic7.jpg" alt="Personal photo 7" loading="lazy"><figcaption>Memory 07</figcaption></figure><figure><img src="image/pic8.jpg" alt="Personal photo 8" loading="lazy"><figcaption>Memory 08</figcaption></figure></div></div></div><details class="friendship"><summary>A Friendship I Treasure ♡</summary>
+            
+
+            
+
+            <p>
+                I do not have many close friends, but
+                I have one special friend named Miera.
+                Although some people may find it unusual
+                for a 20-year-old girl to have only a few
+                close friends, I believe that trust
+                takes time to build.
+            </p>
+
+            <p>
+                Miera was actually my manager when I worked
+                at Klinik Anda. Over time, we became close
+                friends who shared our problems, supported
+                each other, and genuinely cared for one another.
+            </p>
+
+            <p>
+                She was a master's student at Universiti
+                Malaya (UM) in the Faculty of Engineering.
+                I am grateful to have met her because
+                she has taught me so many new things.
+            </p>
+
+            <p>
+                For example, she helped me learn how to
+                dress properly and choose blusher and
+                lipstick shades that suit me.
+                Thanks to her, I have become more confident
+                in choosing my outfits and makeup.
+                I truly appreciate having someone
+                like her in my life.
+            </p>
+        </details></section><section class="paper" id="journey"><div class="chapter center">02 / THE INVISIBLE THREAD</div><h2 class="center">Every Chapter Led Me Here</h2><div class="thread" id="thread"><svg viewBox="0 0 800 90" preserveAspectRatio="none" aria-hidden="true"><path d="M20 45 C100 -35 170 120 270 45 S440 -30 530 45 S700 120 780 45" stroke="#a53860" stroke-width="3" fill="none"/><g fill="#a53860" stroke="#fff5e8" stroke-width="3"><circle cx="20" cy="45" r="8"/><circle cx="270" cy="45" r="8"/><circle cx="530" cy="45" r="8"/><circle cx="780" cy="45" r="8"/></g></svg></div><div class="tabs" role="tablist" aria-label="Life chapters"><button role="tab" aria-selected="false">2006</button><button role="tab" aria-selected="false">2009</button><button role="tab" aria-selected="true">Present</button><button role="tab" aria-selected="false">Future</button></div><div class="chapter-content" role="tabpanel" aria-live="polite"><h3 id="chapterTitle"></h3><p id="chapterText"></p></div><p class="center subtitle">Sometimes, a different path leads to the right destination.</p></section><section class="paper film center" id="film"><div class="chapter">03 / A LIFE IN MOTION</div><h2>A Little Film of My Life ♡</h2><div class="film-frame"><iframe width="560" height="315" src="https://www.youtube.com/embed/uv4VrYKmF-U?si=9FPYydXQGVRlndm0" title="A Little Film of My Life" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="subtitle">Little moments worth remembering.</p></section><section class="paper center" id="letter"><div class="chapter">04 / TO BE OPENED IN THE FUTURE</div><h2>A Letter to Her</h2><p class="subtitle">To the woman I haven't met yet.</p><button class="envelope" id="envelope" aria-label="Open letter" aria-expanded="false" aria-controls="letterText"><span class="note-slip">Dear future me,</span><span class="pocket"></span><span class="flap"></span><span class="seal">N</span></button><button class="action" id="letterButton" aria-expanded="false" aria-controls="letterText">BREAK THE SEAL</button><article class="letter-text" id="letterText" hidden><h2>Dear Future Me,</h2><p>I wonder where you are now. Have you completed your degree and master's? Have you become the librarian you always dreamed of becoming?</p><p>I hope you have your own little apartment overlooking the city, filled with books, cats and peace. I hope you can finally give Mama and Babah the comfortable life they deserve.</p><p>More than anything, I hope you are happy with the woman you have become. Remember the twenty-year-old girl who had so many dreams and refused to stop trying.</p><p>Forever rooting for you,</p><div class="signature">nabhh.sulmn ♡</div><p>December 2026</p></article></section><div class="closing">To be continued...<br><small>My story is still being written.</small></div></main></div><aside class="bookmark" aria-label="Journal chapters"><a href="#identity" id="identityLink">01</a><a href="#journey">02</a><a href="#film">03</a><a href="#letter">04</a></aside><script>
+const book=document.getElementById('book'),identity=document.getElementById('identity'),cover=document.getElementById('cover'),openBook=document.getElementById('openBook');function toggleBook(force){const open=typeof force==='boolean'?force:identity.hidden;identity.hidden=!open;book.classList.toggle('open',open);cover.setAttribute('aria-expanded',open);openBook.setAttribute('aria-expanded',open);openBook.textContent=open?'CLOSE MY JOURNAL':'OPEN MY JOURNAL ✧';if(open)setTimeout(()=>identity.scrollIntoView({behavior:'smooth'}),650)}cover.onclick=()=>toggleBook();openBook.onclick=()=>toggleBook();document.getElementById('identityLink').onclick=e=>{if(identity.hidden){e.preventDefault();toggleBook(true)}};
+const chapters=[['Where It All Began','Born on 17 May 2006 in Kuala Lumpur, the beginning of my little story.'],['A Place Called Home','In 2009, my family moved from Taman Hillview, Ampang, to Kajang, where I spent most of my childhood.'],['The Girl I Am Today','When I was younger, I dreamed of becoming a doctor. As I grew older, I discovered that Library Informatics suited my interests better. Today, I am pursuing my diploma at UiTM Kedah and working towards a meaningful career.'],['The Woman I Aspire to Be','I hope to complete my degree and master’s studies, become a professional librarian and build an independent, peaceful life.']];const tabs=[...document.querySelectorAll('.tabs button')];function selectChapter(i){tabs.forEach((b,j)=>b.setAttribute('aria-selected',i===j));document.getElementById('chapterTitle').textContent=chapters[i][0];document.getElementById('chapterText').textContent=chapters[i][1]}tabs.forEach((b,i)=>b.onclick=()=>selectChapter(i));selectChapter(2);
+const envelope=document.getElementById('envelope'),letterText=document.getElementById('letterText'),letterButton=document.getElementById('letterButton');function toggleLetter(){const open=letterText.hidden;letterText.hidden=!open;envelope.classList.toggle('open',open);envelope.setAttribute('aria-expanded',open);letterButton.setAttribute('aria-expanded',open);letterButton.textContent=open?'SEAL THE LETTER':'BREAK THE SEAL'}envelope.onclick=toggleLetter;letterButton.onclick=toggleLetter;
+if('IntersectionObserver' in window){new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen')})).observe(document.getElementById('thread'));const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.bookmark a').forEach(a=>a.classList.toggle('current',a.hash==='#'+e.target.id))}),{rootMargin:'-15% 0px -55% 0px'});document.querySelectorAll('main section[id]').forEach(e=>observer.observe(e))}else document.getElementById('thread').classList.add('seen');
+</script><footer>
+    &copy; 2026 Personal Website ♡
+</footer>
+
+
+
+
+<button id="backToTop" type="button" title="Back to Top" aria-label="Back to Top"><img src="image/flower_button_transparent.png" alt=""></button>
+<script>
+(function(){
+ const button=document.getElementById('backToTop');
+ function updateButton(){button.classList.toggle('show',window.scrollY>200);}
+ window.addEventListener('scroll',updateButton,{passive:true});
+ button.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+ updateButton();
+})();
+</script>
+<script src="audio/music.js"></script>
+<script>
+(()=>{const track=document.querySelector('.scrap-grid');const original=[...track.children];original.forEach(item=>{const copy=item.cloneNode(true);copy.setAttribute('aria-hidden','true');track.appendChild(copy);});})();
+</script>
+</body>
+</html>
